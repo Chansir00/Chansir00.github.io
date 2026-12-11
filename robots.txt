@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chansir00.github.io/sitemap.xml
