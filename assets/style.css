@@ -589,20 +589,39 @@ a:hover {
 
 .project-visual {
   position: relative;
+  padding: 0;
   border-radius: 11px;
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   background-color: rgba(10, 1, 24, 0.72);
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
   min-height: 156px;
+  cursor: zoom-in;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.project-visual:hover {
+  border-color: rgba(186, 179, 255, 0.45);
 }
 
 .project-visual.is-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+}
+
+.project-visual.is-diagram {
+  background-color: #f8f9fc;
+  padding: 6px;
+}
+
+.project-visual.is-diagram img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   display: block;
 }
 
@@ -1104,6 +1123,70 @@ a:hover {
 
 .footer-inner p {
   margin: 0;
+}
+
+/* Lightbox */
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 1, 16, 0.86);
+  backdrop-filter: blur(8px);
+}
+
+.lightbox-figure {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  max-width: min(1040px, 92vw);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.lightbox-figure img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 10px;
+  border: 1px solid rgba(186, 179, 255, 0.28);
+  background: #ffffff;
+  object-fit: contain;
+}
+
+.lightbox-figure figcaption {
+  font-size: 13px;
+  color: var(--text-lead);
+  text-align: center;
+}
+
+.lightbox-close {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  z-index: 3;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(14, 5, 32, 0.9);
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
 }
 
 /* Toast */

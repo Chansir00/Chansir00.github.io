@@ -300,6 +300,37 @@
     printBtn.addEventListener("click", () => window.print());
   }
 
+  // Click-to-zoom Lightbox
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const lightboxClose = document.getElementById("lightboxClose");
+  const lightboxBackdrop = document.getElementById("lightboxBackdrop");
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.hidden = true;
+    lightbox.setAttribute("aria-hidden", "true");
+  }
+
+  document.querySelectorAll("[data-zoom]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!lightbox || !lightboxImg) return;
+      const img = btn.querySelector("img");
+      lightboxImg.src = btn.getAttribute("data-zoom");
+      lightboxImg.alt = img ? img.alt : "";
+      if (lightboxCaption) lightboxCaption.textContent = img ? img.alt : "";
+      lightbox.hidden = false;
+      lightbox.setAttribute("aria-hidden", "false");
+    });
+  });
+
+  if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+  if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && lightbox && !lightbox.hidden) closeLightbox();
+  });
+
   const yearEl = document.getElementById("yearNow");
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());

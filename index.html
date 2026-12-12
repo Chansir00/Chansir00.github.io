@@ -250,23 +250,13 @@
         <!-- Project 1: ATMFNet -->
         <article class="project-card magical-card" data-category="cv" data-repo="ATMFNet">
           <div class="card-inner project-inner">
-            <div class="project-visual card-gridline" aria-hidden="true">
-              <svg viewBox="0 0 260 156" class="schematic-svg">
-                <rect x="14" y="24" width="54" height="38" rx="6" class="svg-box-cyan"/>
-                <text x="41" y="47" class="svg-title">RGB</text>
-                <rect x="14" y="94" width="54" height="38" rx="6" class="svg-box-amber"/>
-                <text x="41" y="117" class="svg-title">Thermal</text>
-                <path d="M68 43 L98 65 M68 113 L98 91" class="svg-line"/>
-                <rect x="98" y="36" width="78" height="84" rx="8" class="svg-box-violet"/>
-                <text x="137" y="65" class="svg-title">ATMFNet</text>
-                <text x="137" y="80" class="svg-sub">CMFA + DAF</text>
-                <text x="137" y="94" class="svg-sub">Distillation</text>
-                <path d="M176 78 L194 78" class="svg-line"/>
-                <rect x="194" y="46" width="52" height="64" rx="6" class="svg-box"/>
-                <text x="220" y="75" class="svg-title">Real-Time</text>
-                <text x="220" y="89" class="svg-sub">RGB-T Det.</text>
-              </svg>
-            </div>
+            <button type="button" class="project-visual is-diagram" data-zoom="assets/images/atmfnet-arch.jpg" aria-label="Zoom ATMFNet Architecture">
+              <img
+                src="assets/images/atmfnet-arch.jpg"
+                alt="ATMFNet: Asymmetric Transformer-based Multimodal Fusion Network Architecture"
+                loading="lazy"
+              />
+            </button>
             <div class="project-body">
               <div class="project-top">
                 <span class="project-badge" data-i18n="p1.badge">多模态目标检测 · AAICV 2026 第一作者</span>
@@ -301,14 +291,13 @@
         <!-- Project 2: Grounding-DINO -->
         <article class="project-card magical-card" data-category="cv" data-repo="Grounding-DINO">
           <div class="card-inner project-inner">
-            <div class="project-visual is-photo">
+            <button type="button" class="project-visual is-photo" data-zoom="assets/images/grounding-dino-flir.jpg" aria-label="Zoom Grounding-DINO FLIR Detection">
               <img
-                src="assets/images/grounding-dino-thermal.jpg"
-                alt="Grounding-DINO Thermal Infrared Few-Shot Cross-Attention Schematic"
+                src="assets/images/grounding-dino-flir.jpg"
+                alt="Grounding-DINO FLIR Infrared Detection Comparison and Response Heatmap"
                 loading="lazy"
               />
-              <div class="visual-edge-fade" aria-hidden="true"></div>
-            </div>
+            </button>
             <div class="project-body">
               <div class="project-top">
                 <span class="project-badge" data-i18n="p2.badge">视觉-语言模型 · 红外少样本微调</span>
@@ -343,23 +332,13 @@
         <!-- Project 3: MAD (Thesis) -->
         <article class="project-card magical-card" data-category="signal">
           <div class="card-inner project-inner">
-            <div class="project-visual card-gridline" aria-hidden="true">
-              <svg viewBox="0 0 260 156" class="schematic-svg">
-                <rect x="14" y="34" width="58" height="88" rx="6" class="svg-box"/>
-                <path d="M21 72 L31 64 L41 79 L51 60 L61 74 L67 68" class="svg-line"/>
-                <text x="43" y="96" class="svg-title">Mag. Raw</text>
-                <text x="43" y="109" class="svg-sub">Low SNR</text>
-                <path d="M72 78 L94 78" class="svg-line"/>
-                <rect x="94" y="32" width="76" height="92" rx="8" class="svg-box-violet"/>
-                <text x="132" y="64" class="svg-title">SLR-SVD</text>
-                <text x="132" y="80" class="svg-sub">FL-BSVD</text>
-                <text x="132" y="95" class="svg-sub">T-F-S Const.</text>
-                <path d="M170 78 L190 78" class="svg-line"/>
-                <rect x="190" y="34" width="56" height="88" rx="6" class="svg-box-emerald"/>
-                <path d="M197 92 L207 92 L216 54 L225 92 L239 92" class="svg-signal"/>
-                <text x="218" y="110" class="svg-sub">Recovered</text>
-              </svg>
-            </div>
+            <button type="button" class="project-visual is-diagram" data-zoom="assets/images/mad-pipeline.jpg" aria-label="Zoom MAD Low-Rank Recovery Pipeline">
+              <img
+                src="assets/images/mad-pipeline.jpg"
+                alt="MAD Time-Frequency-Space Constrained Low-Rank Magnetic Anomaly Recovery Pipeline"
+                loading="lazy"
+              />
+            </button>
             <div class="project-body">
               <div class="project-top">
                 <span class="project-badge" data-i18n="p3.badge">本科毕业设计 · 微弱磁异常信号处理</span>
@@ -389,23 +368,13 @@
         <!-- Project 4: ROS Quadruped Rescue Robot -->
         <article class="project-card magical-card" data-category="robotics" data-repo="2024robotcup">
           <div class="card-inner project-inner">
-            <div class="project-visual card-gridline" aria-hidden="true">
-              <svg viewBox="0 0 260 156" class="schematic-svg">
-                <rect x="14" y="34" width="60" height="88" rx="6" class="svg-box"/>
-                <text x="44" y="68" class="svg-title">Lite3</text>
-                <text x="44" y="83" class="svg-sub">Quadruped</text>
-                <text x="44" y="97" class="svg-sub">ROS</text>
-                <path d="M74 78 L94 78" class="svg-line"/>
-                <rect x="94" y="34" width="76" height="88" rx="8" class="svg-box-violet"/>
-                <text x="132" y="66" class="svg-title">YOLOv5</text>
-                <text x="132" y="81" class="svg-sub">Mediapipe</text>
-                <text x="132" y="96" class="svg-sub">OpenCV</text>
-                <path d="M170 78 L190 78" class="svg-line"/>
-                <rect x="190" y="42" width="56" height="72" rx="6" class="svg-box-cyan"/>
-                <text x="218" y="75" class="svg-title">PID</text>
-                <text x="218" y="90" class="svg-sub">Rescue Nav</text>
-              </svg>
-            </div>
+            <button type="button" class="project-visual is-photo" data-zoom="assets/images/quadruped-rescue.jpg" aria-label="Zoom ROS Quadruped Rescue Robot">
+              <img
+                src="assets/images/quadruped-rescue.jpg"
+                alt="DeepRobotics Lite3 Quadruped Rescue Robot Field Test"
+                loading="lazy"
+              />
+            </button>
             <div class="project-body">
               <div class="project-top">
                 <span class="project-badge" data-i18n="p4.badge">ROS 四足机器人 · 国家级大创项目</span>
@@ -440,23 +409,13 @@
         <!-- Project 5: Loongson 2K0300 SmartCar -->
         <article class="project-card magical-card" data-category="robotics" data-repo="smartcar">
           <div class="card-inner project-inner">
-            <div class="project-visual card-gridline" aria-hidden="true">
-              <svg viewBox="0 0 260 156" class="schematic-svg">
-                <rect x="14" y="34" width="60" height="88" rx="6" class="svg-box"/>
-                <text x="44" y="68" class="svg-title">Camera</text>
-                <text x="44" y="83" class="svg-sub">Grayscale</text>
-                <text x="44" y="97" class="svg-sub">OpenCV</text>
-                <path d="M74 78 L94 78" class="svg-line"/>
-                <rect x="94" y="34" width="74" height="88" rx="8" class="svg-box-violet"/>
-                <text x="131" y="68" class="svg-title">2K0300</text>
-                <text x="131" y="83" class="svg-sub">Linux Kernel</text>
-                <text x="131" y="97" class="svg-sub">Centerline</text>
-                <path d="M168 78 L188 78" class="svg-line"/>
-                <rect x="188" y="42" width="58" height="72" rx="6" class="svg-box-cyan"/>
-                <text x="217" y="75" class="svg-title">PID</text>
-                <text x="217" y="90" class="svg-sub">Steer / Vel</text>
-              </svg>
-            </div>
+            <button type="button" class="project-visual is-diagram" data-zoom="assets/images/smartcar-arch.jpg" aria-label="Zoom Loongson 2K0300 SmartCar Architecture">
+              <img
+                src="assets/images/smartcar-arch.jpg"
+                alt="Loongson 2K0300 Intelligent Car System Architecture Diagram"
+                loading="lazy"
+              />
+            </button>
             <div class="project-body">
               <div class="project-top">
                 <span class="project-badge" data-i18n="p5.badge">国产嵌入式 · CRAIC 国家一等奖</span>
@@ -612,6 +571,15 @@
       <p class="footer-note" data-i18n="footer.note">Academic Homepage · Hosted on GitHub Pages</p>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Preview">✕</button>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
