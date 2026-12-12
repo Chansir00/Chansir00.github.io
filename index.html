@@ -72,7 +72,7 @@
             我就读于<strong>中国地质大学（武汉）自动化专业</strong>，研究与工程兴趣聚焦于<strong>红外与多模态（RGB-T）目标检测</strong>、<strong>视觉-语言少样本微调</strong>，以及<strong>嵌入式视觉与机器人系统部署</strong>。
           </p>
           <p data-i18n="hero.p2">
-            我的实践贯穿算法研究与底层落地：既在 PyTorch 上探索文本提示增强的 Grounding-DINO 红外少样本检测与基于非对称 Transformer 的 RGB-T 融合网络（ATMFNet），也在龙芯 2K0300 Linux 平台、ROS2 机器人与 Qt6 桌面软件中完成完整的工程实现。
+            我的实践贯穿算法研究与底层落地：既在 PyTorch 上探索文本提示增强的 Grounding-DINO 红外少样本检测与基于非对称 Transformer 的 RGB-T 融合网络（ATMFNet），也在 MATLAB 中开展基于时频空间约束的微弱磁异常信号低秩恢复研究，并在龙芯 2K0300 Linux 与 ROS2 机器人平台完成工程部署。
           </p>
         </div>
 
@@ -80,9 +80,9 @@
           <span class="interests-label" data-i18n="hero.interestsLabel">研究方向</span>
           <ul class="pill-list">
             <li data-i18n="hero.int1">红外 / RGB-T 多模态目标检测</li>
-            <li data-i18n="hero.int2">视觉-语言模型与少样本微调</li>
-            <li data-i18n="hero.int3">嵌入式视觉与机器人系统</li>
-            <li data-i18n="hero.int4">C++ / Qt6 工程开发</li>
+            <li data-i18n="hero.int2">微弱磁异常信号低秩恢复</li>
+            <li data-i18n="hero.int3">视觉-语言模型与少样本微调</li>
+            <li data-i18n="hero.int4">嵌入式视觉与机器人系统</li>
           </ul>
         </div>
 
@@ -165,8 +165,8 @@
           <span class="news-text" data-i18n="news.n3">完成 2025 全国大学生智能汽车竞赛（极速光电龙芯组）与 2025 中国机器人及人工智能大赛（CRAIC）参赛系统开发。</span>
         </li>
         <li>
-          <time class="news-date">2024.06</time>
-          <span class="news-text" data-i18n="news.n4">开源 <strong>Qt6_drawapp</strong> 矢量图形绘制桌面应用，支持多图元变换、编组拆分、撤销重做与文件序列化。</span>
+          <time class="news-date">2026</time>
+          <span class="news-text" data-i18n="news.n4">开展本科毕业设计 <strong>MAD</strong>：基于时频空间约束的微弱磁异常信号低秩恢复方法研究与仿真/实测验证（SVD / SLR-SVD / FL-BSVD）。</span>
         </li>
       </ul>
     </section>
@@ -176,14 +176,14 @@
       <div class="section-header section-header-row">
         <div>
           <h2 id="research-heading" data-i18n="projects.title">科研与精选项目</h2>
-          <p class="section-subtitle" data-i18n="projects.subtitle">涵盖红外多模态目标检测、嵌入式视觉部署与 C++/Qt6 工程实践</p>
+          <p class="section-subtitle" data-i18n="projects.subtitle">涵盖红外多模态目标检测、微弱信号低秩恢复与嵌入式机器人系统</p>
         </div>
 
         <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
           <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">全部</button>
           <button type="button" class="filter-tab" data-filter="cv" role="tab" aria-selected="false" data-i18n="filter.cv">视觉与 AI</button>
+          <button type="button" class="filter-tab" data-filter="signal" role="tab" aria-selected="false" data-i18n="filter.signal">信号处理</button>
           <button type="button" class="filter-tab" data-filter="robotics" role="tab" aria-selected="false" data-i18n="filter.robotics">机器人与嵌入式</button>
-          <button type="button" class="filter-tab" data-filter="software" role="tab" aria-selected="false" data-i18n="filter.software">软件工程</button>
         </div>
       </div>
 
@@ -352,50 +352,50 @@
           </div>
         </article>
 
-        <!-- Project 4: Qt6_drawapp -->
-        <article class="project-card" data-category="software" data-repo="Qt6_drawapp">
+        <!-- Project 4: MAD (Undergraduate Thesis) -->
+        <article class="project-card" data-category="signal">
           <div class="project-visual" aria-hidden="true">
             <svg viewBox="0 0 260 150" class="schematic-svg">
               <rect x="8" y="8" width="244" height="134" rx="8" class="svg-frame"/>
-              <!-- Window Chrome -->
-              <rect x="22" y="22" width="216" height="106" rx="6" class="svg-box"/>
-              <line x1="22" y1="40" x2="238" y2="40" class="svg-divider"/>
-              <circle cx="34" cy="31" r="3" class="svg-dot"/>
-              <circle cx="44" cy="31" r="3" class="svg-dot"/>
-              <circle cx="54" cy="31" r="3" class="svg-dot"/>
-              <text x="130" y="34" class="svg-sub">QGraphicsView Canvas</text>
-              <!-- Vector Shapes -->
-              <rect x="46" y="56" width="44" height="36" rx="2" class="svg-det"/>
-              <circle cx="132" cy="82" r="24" class="svg-box-accent"/>
-              <polygon points="194,54 218,104 170,104" class="svg-box"/>
+              <!-- Noisy Magnetic Matrix -->
+              <rect x="18" y="34" width="58" height="76" rx="5" class="svg-box"/>
+              <path d="M24 68 L34 62 L44 74 L54 58 L64 70 L70 64" class="svg-line"/>
+              <text x="47" y="90" class="svg-title">Mag. Raw</text>
+              <text x="47" y="102" class="svg-sub">Weak SNR</text>
+              <path d="M76 72 L96 72" class="svg-line"/>
+              <!-- Low-Rank Recovery -->
+              <rect x="96" y="32" width="74" height="80" rx="6" class="svg-box-strong"/>
+              <text x="133" y="60" class="svg-title-inv">SLR-SVD</text>
+              <text x="133" y="75" class="svg-sub-inv">FL-BSVD</text>
+              <text x="133" y="90" class="svg-sub-inv">T-F-S Const.</text>
+              <path d="M170 72 L190 72" class="svg-line"/>
+              <!-- Recovered Anomaly -->
+              <rect x="190" y="34" width="52" height="76" rx="5" class="svg-box-accent"/>
+              <path d="M196 86 L206 86 L214 52 L222 86 L236 86" class="svg-det" style="stroke-dasharray:none"/>
+              <text x="216" y="102" class="svg-sub">Recovered</text>
             </svg>
           </div>
           <div class="project-body">
             <div class="project-top">
-              <span class="project-badge" data-i18n="p4.badge">软件工程 · C++ 桌面应用</span>
-              <span class="project-date">2024</span>
+              <span class="project-badge" data-i18n="p4.badge">本科毕业设计 · 磁异常信号处理</span>
+              <span class="project-date">2026</span>
             </div>
-            <h3 class="project-title">
-              <a href="https://github.com/Chansir00/Qt6_drawapp" target="_blank" rel="noopener noreferrer" data-i18n="p4.title">
-                Qt6_drawapp：基于 QGraphicsView 架构的交互式矢量绘图软件
-              </a>
+            <h3 class="project-title" data-i18n="p4.title">
+              MAD：基于时频空间约束的微弱磁异常信号低秩恢复方法
             </h3>
             <p class="project-desc" data-i18n="p4.desc">
-              使用 C++ 与 Qt6 开发的跨平台桌面矢量绘图工具，采用 QGraphicsView 场景-视图架构与 QSS 界面美化；支持圆、矩形、三角形与直线等图元绘制，单选/多选缩放旋转、编组拆分、颜色编辑、撤销/重做及工程文件序列化读写。
+              围绕复杂背景噪声下的微弱磁异常检测（MAD）问题，在 MATLAB 中实现并对比了 SVD、SLR-SVD 与 FL-BSVD 等低秩矩阵恢复方法，结合时频域与空间域联合约束完成仿真对照与实测磁场矩阵恢复验证。
             </p>
             <div class="project-footer">
               <ul class="tag-list">
-                <li>C++</li>
-                <li>Qt6</li>
-                <li>QGraphicsView</li>
-                <li>QSS</li>
-                <li>CMake</li>
+                <li>MATLAB</li>
+                <li>SVD / SLR-SVD</li>
+                <li>FL-BSVD</li>
+                <li>Low-Rank Recovery</li>
+                <li>Signal Processing</li>
               </ul>
               <div class="project-links">
-                <a class="repo-link" href="https://github.com/Chansir00/Qt6_drawapp" target="_blank" rel="noopener noreferrer">
-                  <span>Code</span>
-                  <span class="star-count" data-stars="3">★ 3</span>
-                </a>
+                <span class="repo-link is-static" data-i18n="p4.status">B.Eng. Thesis · Private</span>
               </div>
             </div>
           </div>
@@ -537,8 +537,8 @@
               <dd data-i18n="skills.s2Val">C / C++ · ROS2 · Embedded Linux · LoongArch (2K0300) · 内核与交叉编译 · Makefile / CMake</dd>
             </div>
             <div>
-              <dt data-i18n="skills.s3Label">软件工程与工具</dt>
-              <dd>Python · Qt6 (QGraphicsView / QSS) · Git · Docker · Linux Shell · HTML / CSS</dd>
+              <dt data-i18n="skills.s3Label">信号处理与工具</dt>
+              <dd data-i18n="skills.s3Val">MATLAB · Python · SVD / 低秩矩阵恢复 · Git · Docker · Linux Shell</dd>
             </div>
           </dl>
         </div>

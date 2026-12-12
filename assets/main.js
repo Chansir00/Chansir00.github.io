@@ -22,12 +22,12 @@
       "hero.p1":
         "我就读于<strong>中国地质大学（武汉）自动化专业</strong>，研究与工程兴趣聚焦于<strong>红外与多模态（RGB-T）目标检测</strong>、<strong>视觉-语言少样本微调</strong>，以及<strong>嵌入式视觉与机器人系统部署</strong>。",
       "hero.p2":
-        "我的实践贯穿算法研究与底层落地：既在 PyTorch 上探索文本提示增强的 Grounding-DINO 红外少样本检测与基于非对称 Transformer 的 RGB-T 融合网络（ATMFNet），也在龙芯 2K0300 Linux 平台、ROS2 机器人与 Qt6 桌面软件中完成完整的工程实现。",
+        "我的实践贯穿算法研究与底层落地：既在 PyTorch 上探索文本提示增强的 Grounding-DINO 红外少样本检测与基于非对称 Transformer 的 RGB-T 融合网络（ATMFNet），也在 MATLAB 中开展基于时频空间约束的微弱磁异常信号低秩恢复研究，并在龙芯 2K0300 Linux 与 ROS2 机器人平台完成工程部署。",
       "hero.interestsLabel": "研究方向",
       "hero.int1": "红外 / RGB-T 多模态目标检测",
-      "hero.int2": "视觉-语言模型与少样本微调",
-      "hero.int3": "嵌入式视觉与机器人系统",
-      "hero.int4": "C++ / Qt6 工程开发",
+      "hero.int2": "微弱磁异常信号低秩恢复",
+      "hero.int3": "视觉-语言模型与少样本微调",
+      "hero.int4": "嵌入式视觉与机器人系统",
       "hero.copyEmail": "复制邮箱",
       "hero.printCv": "打印 / 导出简历",
       "meta.locationLabel": "地点",
@@ -45,13 +45,13 @@
       "news.n3":
         "完成 2025 全国大学生智能汽车竞赛（极速光电龙芯组）与 2025 中国机器人及人工智能大赛（CRAIC）参赛系统开发。",
       "news.n4":
-        "开源 <strong>Qt6_drawapp</strong> 矢量图形绘制桌面应用，支持多图元变换、编组拆分、撤销重做与文件序列化。",
+        "开展本科毕业设计 <strong>MAD</strong>：基于时频空间约束的微弱磁异常信号低秩恢复方法研究与仿真/实测验证（SVD / SLR-SVD / FL-BSVD）。",
       "projects.title": "科研与精选项目",
-      "projects.subtitle": "涵盖红外多模态目标检测、嵌入式视觉部署与 C++/Qt6 工程实践",
+      "projects.subtitle": "涵盖红外多模态目标检测、微弱信号低秩恢复与嵌入式机器人系统",
       "filter.all": "全部",
       "filter.cv": "视觉与 AI",
+      "filter.signal": "信号处理",
       "filter.robotics": "机器人与嵌入式",
-      "filter.software": "软件工程",
       "p1.badge": "计算机视觉 · 视觉-语言模型",
       "p1.title": "基于文本描述增强的 Grounding-DINO 红外 FLIR 少样本目标检测微调研究",
       "p1.desc":
@@ -64,10 +64,11 @@
       "p3.title": "2025 全国大学生智能汽车竞赛 · 极速光电龙芯组视觉控制系统",
       "p3.desc":
         "基于龙芯 2K0300 国产嵌入式开发板，从底层完成 Linux 内核裁剪编译、Wi-Fi/SSH 网络环境配置与龙芯架构（LoongArch）OpenCV 交叉编译，基于 CMake 与 C/C++ 实现高速赛道图像采集、特征提取与闭环运动控制。",
-      "p4.badge": "软件工程 · C++ 桌面应用",
-      "p4.title": "Qt6_drawapp：基于 QGraphicsView 架构的交互式矢量绘图软件",
+      "p4.badge": "本科毕业设计 · 磁异常信号处理",
+      "p4.title": "MAD：基于时频空间约束的微弱磁异常信号低秩恢复方法",
       "p4.desc":
-        "使用 C++ 与 Qt6 开发的跨平台桌面矢量绘图工具，采用 QGraphicsView 场景-视图架构与 QSS 界面美化；支持圆、矩形、三角形与直线等图元绘制，单选/多选缩放旋转、编组拆分、颜色编辑、撤销/重做及工程文件序列化读写。",
+        "围绕复杂背景噪声下的微弱磁异常检测（MAD）问题，在 MATLAB 中实现并对比了 SVD、SLR-SVD 与 FL-BSVD 等低秩矩阵恢复方法，结合时频域与空间域联合约束完成仿真对照与实测磁场矩阵恢复验证。",
+      "p4.status": "本科毕业设计 · 私有仓库",
       "p5.badge": "机器人与无人机 · 竞赛工程合集",
       "p5.title": "机器人感知决策与无人机嵌入式控制竞赛项目（RoboCup / CRAIC / Flight）",
       "p5.desc":
@@ -93,7 +94,8 @@
       "skills.s1Val": "PyTorch · OpenCV · Grounding-DINO · YOLOv11 · RGB-T / 红外目标检测 · 多模态融合",
       "skills.s2Label": "机器人与嵌入式",
       "skills.s2Val": "C / C++ · ROS2 · Embedded Linux · LoongArch (2K0300) · 内核与交叉编译 · Makefile / CMake",
-      "skills.s3Label": "软件工程与工具",
+      "skills.s3Label": "信号处理与工具",
+      "skills.s3Val": "MATLAB · Python · SVD / 低秩矩阵恢复 · Git · Docker · Linux Shell",
       "contact.title": "交流与联系",
       "contact.desc":
         "欢迎就红外/多模态目标检测研究、机器人与嵌入式开发、学术合作或推免/求职机会与我联系。",
@@ -112,12 +114,12 @@
       "hero.p1":
         "I am an undergraduate student majoring in <strong>Automation</strong> at <strong>China University of Geosciences (Wuhan)</strong>. My research and engineering interests lie at the intersection of <strong>infrared &amp; RGB-T multimodal object detection</strong>, <strong>few-shot vision-language adaptation</strong>, and <strong>embedded robotic perception</strong>.",
       "hero.p2":
-        "My work spans both algorithmic research and system-level deployment—from text-description-enhanced Grounding-DINO fine-tuning and asymmetric Transformer RGB-T fusion (ATMFNet) in PyTorch, to custom Linux kernel &amp; LoongArch OpenCV deployment, ROS2 robotics, and C++/Qt6 software engineering.",
+        "My work spans both algorithmic research and system-level deployment—from text-description-enhanced Grounding-DINO fine-tuning and asymmetric Transformer RGB-T fusion (ATMFNet) in PyTorch, to low-rank weak magnetic anomaly recovery (MAD) in MATLAB, custom Linux kernel &amp; LoongArch OpenCV deployment, and ROS2 robotics.",
       "hero.interestsLabel": "Research Interests",
       "hero.int1": "Infrared & RGB-T Object Detection",
-      "hero.int2": "Vision-Language & Few-Shot Learning",
-      "hero.int3": "Embedded Vision & Robotics",
-      "hero.int4": "C++ / Qt6 Systems Engineering",
+      "hero.int2": "Low-Rank Magnetic Anomaly Recovery",
+      "hero.int3": "Vision-Language & Few-Shot Learning",
+      "hero.int4": "Embedded Vision & Robotics",
       "hero.copyEmail": "Copy Email",
       "hero.printCv": "Print / Export CV",
       "meta.locationLabel": "Location",
@@ -135,14 +137,14 @@
       "news.n3":
         "Completed embedded vision &amp; robotics stacks for the 2025 National Intelligent Car Race (Loongson Track) and CRAIC 2025.",
       "news.n4":
-        "Open-sourced <strong>Qt6_drawapp</strong>, a C++/Qt6 interactive vector drawing studio built on QGraphicsView and QSS.",
+        "Working on undergraduate thesis <strong>MAD</strong>: low-rank recovery for weak magnetic anomaly signals with time-frequency-space constraints (SVD / SLR-SVD / FL-BSVD).",
       "projects.title": "Research & Selected Projects",
       "projects.subtitle":
-        "Infrared & multimodal object detection, embedded Linux vision systems, and C++/Qt6 engineering",
+        "Infrared & multimodal object detection, weak signal low-rank recovery, and embedded robotics",
       "filter.all": "All",
       "filter.cv": "CV & AI",
+      "filter.signal": "Signal Processing",
       "filter.robotics": "Robotics & Embedded",
-      "filter.software": "Software",
       "p1.badge": "Computer Vision · Vision-Language",
       "p1.title":
         "Text-Description-Enhanced Grounding-DINO for Few-Shot Infrared (FLIR) Object Detection",
@@ -158,10 +160,11 @@
         "2025 National University Students Intelligent Car Race — Loongson 2K0300 Vision & Control",
       "p3.desc":
         "Engineered end-to-end deployment on the Loongson 2K0300 (LoongArch) board: custom Linux kernel compilation, Wi-Fi/SSH provisioning, LoongArch OpenCV cross-compilation, and C++/CMake real-time lane perception and closed-loop control.",
-      "p4.badge": "Software Engineering · C++ Desktop GUI",
-      "p4.title": "Qt6_drawapp: Interactive Vector Drawing Studio Built on QGraphicsView",
+      "p4.badge": "B.Eng. Thesis · Magnetic Signal Processing",
+      "p4.title": "MAD: Low-Rank Recovery for Weak Magnetic Anomaly Signals via Time-Frequency-Space Constraints",
       "p4.desc":
-        "Cross-platform C++/Qt6 vector drawing application styled with QSS, supporting geometric primitives, single/multi-item selection, scaling, rotation, grouping/ungrouping, color customization, undo/redo stacks, and project file persistence.",
+        "Investigated weak magnetic anomaly detection (MAD) under complex background noise. Implemented and benchmarked SVD, SLR-SVD, and FL-BSVD low-rank matrix recovery algorithms in MATLAB across synthetic simulations and real-world magnetic field matrices.",
+      "p4.status": "B.Eng. Thesis · Private Repo",
       "p5.badge": "Robotics & UAV · Competition Systems",
       "p5.title":
         "Robotic Autonomy & UAV Embedded Flight Control (RoboCup / CRAIC / Flight)",
@@ -191,7 +194,8 @@
       "skills.s1Val": "PyTorch · OpenCV · Grounding-DINO · YOLOv11 · RGB-T / Infrared Detection · Multimodal Fusion",
       "skills.s2Label": "Robotics & Embedded",
       "skills.s2Val": "C / C++ · ROS2 · Embedded Linux · LoongArch (2K0300) · Kernel & Cross-Compilation · Makefile / CMake",
-      "skills.s3Label": "Software & Tooling",
+      "skills.s3Label": "Signal Processing & Tooling",
+      "skills.s3Val": "MATLAB · Python · SVD / Low-Rank Matrix Recovery · Git · Docker · Linux Shell",
       "contact.title": "Get in Touch",
       "contact.desc":
         "Open to discussions on infrared/multimodal object detection, robotics & embedded engineering, research collaborations, and graduate or engineering opportunities.",

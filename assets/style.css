@@ -765,6 +765,19 @@ a:hover {
   color: #0f1419;
 }
 
+.repo-link.is-static {
+  background: var(--surface-subtle);
+  border-color: var(--border);
+  color: var(--text-muted);
+  cursor: default;
+}
+
+.repo-link.is-static:hover {
+  background: var(--surface-subtle);
+  border-color: var(--border);
+  color: var(--text-muted);
+}
+
 .star-count {
   opacity: 0.85;
 }
