@@ -1,26 +1,32 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Junxin Chen — Academic Homepage &amp; Portfolio</title>
-  <meta name="description" content="Junxin Chen (Chansir00) — B.Eng. in Automation at China University of Geosciences (Wuhan). Research and engineering in Infrared & RGB-T Multimodal Object Detection, Embedded Robotics, and C++/Python Systems." />
+  <title>Junxin Chen — Academic Homepage</title>
+  <meta name="description" content="Junxin Chen (Chansir00) — B.Eng. in Automation at China University of Geosciences (Wuhan). Infrared & RGB-T Object Detection, Weak Magnetic Anomaly Low-Rank Recovery (MAD), and Embedded Robotics." />
   <meta name="author" content="Junxin Chen" />
   <meta property="og:title" content="Junxin Chen — Academic Homepage" />
-  <meta property="og:description" content="Multimodal & Infrared Object Detection · Robotics & Embedded Systems · China University of Geosciences (Wuhan)" />
+  <meta property="og:description" content="Grounding-DINO FLIR · ATMFNet RGB-T · MAD Low-Rank Recovery · Loongson 2K0300 SmartCar" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://chansir00.github.io/" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3A5F'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAFAF8' font-family='Georgia,serif' font-size='28' font-weight='600'%3EJC%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#0a0118" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0118' stroke='%23887dff' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='24' font-weight='700'%3EJC%3C/text%3E%3C/svg%3E" />
 
-  <!-- Academic Editorial Typography with graceful system fallbacks -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <!-- Sticky Minimal Top Bar -->
+  <!-- Subtle Obsidian-Violet Ambient Canvas -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-stars"></div>
+    <div class="bg-top-glow"></div>
+  </div>
+
+  <!-- Minimal Sticky Navbar -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Junxin Chen Home">
@@ -32,129 +38,113 @@
         <a href="#about" data-i18n="nav.about">简介</a>
         <a href="#research" data-i18n="nav.research">科研与项目</a>
         <a href="#competitions" data-i18n="nav.competitions">竞赛经历</a>
-        <a href="#education" data-i18n="nav.education">教育与技能</a>
+        <a href="#education" data-i18n="nav.education">教育与技术栈</a>
         <a href="#contact" data-i18n="nav.contact">联系</a>
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="icon-btn lang-toggle" id="langToggle" aria-label="Switch Language" title="Switch Chinese / English">
+        <button type="button" class="pill-btn" id="langToggle" aria-label="Switch Language" title="Switch Chinese / English">
           <span id="langLabel">EN</span>
-        </button>
-        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle Color Theme" title="Toggle Light / Dark Mode">
-          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
         </button>
       </div>
     </div>
   </header>
 
   <main class="container main-content">
-    <!-- Hero / Academic Profile Section -->
+    <!-- Restrained Academic Hero -->
     <section class="hero" id="about">
       <div class="hero-bio">
-        <p class="hero-kicker" data-i18n="hero.kicker">ACADEMIC HOMEPAGE · PORTFOLIO</p>
-        <h1 class="hero-name">
-          Junxin Chen
-          <!-- 如需显示中文姓名，可取消下方注释并修改 -->
-          <!-- <span class="hero-name-cn">陈俊鑫</span> -->
-        </h1>
+        <p class="hero-kicker">ACADEMIC HOMEPAGE · CHANSIR00</p>
+        <h1 class="hero-name">Junxin Chen</h1>
         <p class="hero-affiliation" data-i18n="hero.affiliation">
           中国地质大学（武汉） · 自动化专业本科生
         </p>
 
         <div class="hero-summary">
           <p data-i18n="hero.p1">
-            我就读于<strong>中国地质大学（武汉）自动化专业</strong>，研究与工程兴趣聚焦于<strong>红外与多模态（RGB-T）目标检测</strong>、<strong>视觉-语言少样本微调</strong>，以及<strong>嵌入式视觉与机器人系统部署</strong>。
+            我就读于<strong>中国地质大学（武汉）自动化专业</strong>，研究兴趣集中在<strong>红外与多模态（RGB-T）目标检测</strong>、<strong>微弱磁异常信号低秩恢复</strong>，以及<strong>嵌入式视觉与机器人系统</strong>。
           </p>
           <p data-i18n="hero.p2">
-            我的实践贯穿算法研究与底层落地：既在 PyTorch 上探索文本提示增强的 Grounding-DINO 红外少样本检测与基于非对称 Transformer 的 RGB-T 融合网络（ATMFNet），也在 MATLAB 中开展基于时频空间约束的微弱磁异常信号低秩恢复研究，并在龙芯 2K0300 Linux 与 ROS2 机器人平台完成工程部署。
+            工作围绕算法研究与系统落地展开：在 PyTorch 上开展文本描述增强的 Grounding-DINO 红外少样本检测与非对称 Transformer RGB-T 融合网络（ATMFNet）研究，在 MATLAB 中推进基于时频空间约束的磁异常低秩恢复毕业设计（MAD），并在龙芯 2K0300 Linux 与 ROS2 平台完成嵌入式工程实现。
           </p>
         </div>
 
         <div class="research-interests">
           <span class="interests-label" data-i18n="hero.interestsLabel">研究方向</span>
           <ul class="pill-list">
-            <li data-i18n="hero.int1">红外 / RGB-T 多模态目标检测</li>
+            <li data-i18n="hero.int1">红外 / RGB-T 目标检测</li>
             <li data-i18n="hero.int2">微弱磁异常信号低秩恢复</li>
-            <li data-i18n="hero.int3">视觉-语言模型与少样本微调</li>
+            <li data-i18n="hero.int3">视觉-语言少样本微调</li>
             <li data-i18n="hero.int4">嵌入式视觉与机器人系统</li>
           </ul>
         </div>
 
         <div class="hero-links">
           <a class="btn btn-primary" href="https://github.com/Chansir00" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
               <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
             </svg>
             <span>GitHub</span>
           </a>
 
-          <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="a642717304@gmail.com">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-            </svg>
+          <button type="button" class="btn btn-glass" id="copyEmailBtn" data-email="a642717304@gmail.com">
             <span data-i18n="hero.copyEmail">复制邮箱</span>
           </button>
 
           <button type="button" class="btn btn-ghost" id="printCvBtn">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M6 9V2h12v7"></path>
-              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-              <rect x="6" y="14" width="12" height="8"></rect>
-            </svg>
-            <span data-i18n="hero.printCv">打印 / 导出简历</span>
+            <span data-i18n="hero.printCv">导出简历 PDF</span>
           </button>
         </div>
       </div>
 
-      <aside class="hero-card" aria-label="Profile Card">
-        <div class="avatar-frame">
-          <img
-            src="https://avatars.githubusercontent.com/u/125932817?v=4"
-            alt="Junxin Chen Avatar"
-            width="176"
-            height="176"
-            loading="eager"
-            onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
-          />
-          <div class="avatar-fallback" aria-hidden="true">JC</div>
+      <aside class="hero-card magical-card" aria-label="Profile Card">
+        <div class="card-inner profile-card-inner">
+          <div class="avatar-frame">
+            <img
+              src="https://avatars.githubusercontent.com/u/125932817?v=4"
+              alt="Junxin Chen Avatar"
+              width="144"
+              height="144"
+              loading="eager"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+            />
+            <div class="avatar-fallback" aria-hidden="true">JC</div>
+          </div>
+          <dl class="quick-meta">
+            <div>
+              <dt data-i18n="meta.locationLabel">地点</dt>
+              <dd data-i18n="meta.locationVal">中国 · 武汉</dd>
+            </div>
+            <div>
+              <dt data-i18n="meta.schoolLabel">院校</dt>
+              <dd data-i18n="meta.schoolVal">中国地质大学（武汉）</dd>
+            </div>
+            <div>
+              <dt data-i18n="meta.majorLabel">专业</dt>
+              <dd data-i18n="meta.majorVal">自动化 (B.Eng.)</dd>
+            </div>
+            <div>
+              <dt data-i18n="meta.emailLabel">邮箱</dt>
+              <dd><a href="mailto:a642717304@gmail.com">a642717304@gmail.com</a></dd>
+            </div>
+          </dl>
         </div>
-        <dl class="quick-meta">
-          <div>
-            <dt data-i18n="meta.locationLabel">地点</dt>
-            <dd data-i18n="meta.locationVal">中国 · 武汉</dd>
-          </div>
-          <div>
-            <dt data-i18n="meta.schoolLabel">院校</dt>
-            <dd data-i18n="meta.schoolVal">中国地质大学（武汉）</dd>
-          </div>
-          <div>
-            <dt data-i18n="meta.majorLabel">专业</dt>
-            <dd data-i18n="meta.majorVal">自动化 (B.Eng.)</dd>
-          </div>
-          <div>
-            <dt data-i18n="meta.emailLabel">邮箱</dt>
-            <dd><a href="mailto:a642717304@gmail.com">a642717304@gmail.com</a></dd>
-          </div>
-        </dl>
       </aside>
     </section>
 
-    <!-- Timeline / Recent Updates -->
+    <!-- Recent Updates -->
     <section class="section section-compact" aria-labelledby="news-heading">
       <div class="section-header">
         <h2 id="news-heading" data-i18n="news.title">近期动态</h2>
       </div>
       <ul class="news-list">
         <li>
+          <time class="news-date">2026</time>
+          <span class="news-text" data-i18n="news.n4">开展本科毕业设计 <strong>MAD</strong>：基于时频空间约束的微弱磁异常信号低秩恢复方法研究与验证（SVD / SLR-SVD / FL-BSVD）。</span>
+        </li>
+        <li>
           <time class="news-date">2026.07</time>
-          <span class="news-text" data-i18n="news.n1">完成基于文本描述增强的 <strong>Grounding-DINO</strong> 红外 FLIR 少样本（10-shot）目标检测微调与多提示词训练工程开源。</span>
+          <span class="news-text" data-i18n="news.n1">开源基于文本描述增强的 <strong>Grounding-DINO</strong> 红外 FLIR 少样本（10-shot）目标检测微调工程。</span>
         </li>
         <li>
           <time class="news-date">2026.06</time>
@@ -162,11 +152,7 @@
         </li>
         <li>
           <time class="news-date">2025.08</time>
-          <span class="news-text" data-i18n="news.n3">完成 2025 全国大学生智能汽车竞赛（极速光电龙芯组）与 2025 中国机器人及人工智能大赛（CRAIC）参赛系统开发。</span>
-        </li>
-        <li>
-          <time class="news-date">2026</time>
-          <span class="news-text" data-i18n="news.n4">开展本科毕业设计 <strong>MAD</strong>：基于时频空间约束的微弱磁异常信号低秩恢复方法研究与仿真/实测验证（SVD / SLR-SVD / FL-BSVD）。</span>
+          <span class="news-text" data-i18n="news.n3">完成 2025 全国大学生智能汽车竞赛（极速光电龙芯组）与 CRAIC 2025 机器人系统开发。</span>
         </li>
       </ul>
     </section>
@@ -176,7 +162,7 @@
       <div class="section-header section-header-row">
         <div>
           <h2 id="research-heading" data-i18n="projects.title">科研与精选项目</h2>
-          <p class="section-subtitle" data-i18n="projects.subtitle">涵盖红外多模态目标检测、微弱信号低秩恢复与嵌入式机器人系统</p>
+          <p class="section-subtitle" data-i18n="projects.subtitle">红外多模态目标检测、微弱磁异常信号恢复与嵌入式机器人系统</p>
         </div>
 
         <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
@@ -188,262 +174,244 @@
       </div>
 
       <div class="project-list" id="projectList">
-        <!-- Project 1: Grounding-DINO -->
-        <article class="project-card" data-category="cv" data-repo="Grounding-DINO">
-          <div class="project-visual" aria-hidden="true">
-            <svg viewBox="0 0 260 150" class="schematic-svg">
-              <rect x="8" y="8" width="244" height="134" rx="8" class="svg-frame"/>
-              <!-- Thermal input -->
-              <rect x="20" y="28" width="58" height="44" rx="5" class="svg-box-accent"/>
-              <text x="49" y="48" class="svg-title">FLIR IR</text>
-              <text x="49" y="61" class="svg-sub">10-Shot</text>
-              <!-- Text prompt -->
-              <rect x="20" y="84" width="58" height="38" rx="5" class="svg-box"/>
-              <text x="49" y="101" class="svg-title">Prompts</text>
-              <text x="49" y="113" class="svg-sub">Text Desc.</text>
-              <!-- Connectors -->
-              <path d="M78 50 L104 68 M78 103 L104 82" class="svg-line"/>
-              <!-- Fusion / Grounding-DINO -->
-              <rect x="104" y="44" width="66" height="62" rx="6" class="svg-box-strong"/>
-              <text x="137" y="70" class="svg-title-inv">Grounding</text>
-              <text x="137" y="84" class="svg-title-inv">DINO</text>
-              <text x="137" y="97" class="svg-sub-inv">Cross-Attn</text>
-              <!-- Output -->
-              <path d="M170 75 L190 75" class="svg-line"/>
-              <rect x="190" y="42" width="50" height="66" rx="5" class="svg-box"/>
-              <rect x="198" y="54" width="20" height="18" rx="2" class="svg-det"/>
-              <rect x="214" y="76" width="18" height="22" rx="2" class="svg-det"/>
-              <text x="215" y="122" class="svg-caption">Thermal Det.</text>
-            </svg>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <span class="project-badge" data-i18n="p1.badge">计算机视觉 · 视觉-语言模型</span>
-              <span class="project-date">2026</span>
+        <!-- Project 1: Grounding-DINO (with custom dark thermal showcase visual) -->
+        <article class="project-card magical-card" data-category="cv" data-repo="Grounding-DINO">
+          <div class="card-inner project-inner">
+            <div class="project-visual is-photo">
+              <img
+                src="assets/images/grounding-dino-thermal.jpg"
+                alt="Grounding-DINO Thermal Infrared Few-Shot Cross-Attention Schematic"
+                loading="lazy"
+              />
+              <div class="visual-edge-fade" aria-hidden="true"></div>
             </div>
-            <h3 class="project-title">
-              <a href="https://github.com/Chansir00/Grounding-DINO" target="_blank" rel="noopener noreferrer" data-i18n="p1.title">
-                基于文本描述增强的 Grounding-DINO 红外 FLIR 少样本目标检测微调研究
-              </a>
-            </h3>
-            <p class="project-desc" data-i18n="p1.desc">
-              针对热红外图像纹理缺失与标注稀缺问题，基于 Grounding-DINO 构建面向 FLIR 数据集的少样本（10-shot）微调与训练流水线，引入多提示词文本描述增强（Multi-Prompt Text Description Enhancement）提升跨模态语义对齐与红外目标检测泛化能力。
-            </p>
-            <div class="project-footer">
-              <ul class="tag-list">
-                <li>Python</li>
-                <li>PyTorch</li>
-                <li>Grounding-DINO</li>
-                <li>Few-Shot / FLIR</li>
-                <li>Docker</li>
-              </ul>
-              <div class="project-links">
-                <a class="repo-link" href="https://github.com/Chansir00/Grounding-DINO" target="_blank" rel="noopener noreferrer">
-                  <span>Code</span>
-                  <span class="star-count" data-stars="1">★ 1</span>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge" data-i18n="p1.badge">计算机视觉 · 视觉-语言模型</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://github.com/Chansir00/Grounding-DINO" target="_blank" rel="noopener noreferrer" data-i18n="p1.title">
+                  基于文本描述增强的 Grounding-DINO 红外 FLIR 少样本目标检测微调研究
                 </a>
+              </h3>
+              <p class="project-desc" data-i18n="p1.desc">
+                针对热红外图像纹理缺失与标注稀缺问题，基于 Grounding-DINO 构建面向 FLIR 数据集的少样本（10-shot）微调流水线，引入多提示词文本描述增强以提升跨模态语义对齐与检测泛化能力。
+              </p>
+              <div class="project-footer">
+                <ul class="tag-list">
+                  <li>Python</li>
+                  <li>PyTorch</li>
+                  <li>Grounding-DINO</li>
+                  <li>FLIR 10-Shot</li>
+                  <li>Docker</li>
+                </ul>
+                <div class="project-links">
+                  <a class="repo-link" href="https://github.com/Chansir00/Grounding-DINO" target="_blank" rel="noopener noreferrer">
+                    <span>Code</span>
+                    <span class="star-count" data-stars="1">★ 1</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
         </article>
 
         <!-- Project 2: ATMFNet -->
-        <article class="project-card" data-category="cv" data-repo="ATMFNet">
-          <div class="project-visual" aria-hidden="true">
-            <svg viewBox="0 0 260 150" class="schematic-svg">
-              <rect x="8" y="8" width="244" height="134" rx="8" class="svg-frame"/>
-              <!-- Dual branches -->
-              <rect x="18" y="26" width="52" height="36" rx="5" class="svg-box"/>
-              <text x="44" y="48" class="svg-title">RGB</text>
-              <rect x="18" y="88" width="52" height="36" rx="5" class="svg-box-accent"/>
-              <text x="44" y="110" class="svg-title">Thermal</text>
-              <!-- Asymmetric Transformer Fusion -->
-              <path d="M70 44 L98 62 M70 106 L98 88" class="svg-line"/>
-              <rect x="98" y="38" width="76" height="74" rx="6" class="svg-box-strong"/>
-              <text x="136" y="64" class="svg-title-inv">ATMF</text>
-              <text x="136" y="79" class="svg-sub-inv">Asymmetric</text>
-              <text x="136" y="92" class="svg-sub-inv">Transformer</text>
-              <!-- YOLOv11 Head -->
-              <path d="M174 75 L194 75" class="svg-line"/>
-              <rect x="194" y="45" width="48" height="60" rx="5" class="svg-box"/>
-              <text x="218" y="72" class="svg-title">YOLO</text>
-              <text x="218" y="86" class="svg-sub">v11 Head</text>
-            </svg>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <span class="project-badge" data-i18n="p2.badge">多模态融合 · RGB-T 目标检测</span>
-              <span class="project-date">2025 – 2026</span>
+        <article class="project-card magical-card" data-category="cv" data-repo="ATMFNet">
+          <div class="card-inner project-inner">
+            <div class="project-visual card-gridline" aria-hidden="true">
+              <svg viewBox="0 0 260 156" class="schematic-svg">
+                <rect x="14" y="24" width="54" height="38" rx="6" class="svg-box-cyan"/>
+                <text x="41" y="47" class="svg-title">RGB</text>
+                <rect x="14" y="94" width="54" height="38" rx="6" class="svg-box-amber"/>
+                <text x="41" y="117" class="svg-title">Thermal</text>
+                <path d="M68 43 L98 65 M68 113 L98 91" class="svg-line"/>
+                <rect x="98" y="38" width="76" height="80" rx="8" class="svg-box-violet"/>
+                <text x="136" y="68" class="svg-title">ATMF</text>
+                <text x="136" y="83" class="svg-sub">Asymmetric</text>
+                <text x="136" y="96" class="svg-sub">Transformer</text>
+                <path d="M174 78 L194 78" class="svg-line"/>
+                <rect x="194" y="46" width="52" height="64" rx="6" class="svg-box"/>
+                <text x="220" y="75" class="svg-title">YOLO</text>
+                <text x="220" y="89" class="svg-sub">v11 Head</text>
+              </svg>
             </div>
-            <h3 class="project-title">
-              <a href="https://github.com/Chansir00/ATMFNet" target="_blank" rel="noopener noreferrer" data-i18n="p2.title">
-                ATMFNet：面向 RGB-T 目标检测的非对称 Transformer 多模态融合网络
-              </a>
-            </h3>
-            <p class="project-desc" data-i18n="p2.desc">
-              基于 YOLOv11 架构改进的双模态目标检测网络（Asymmetric Transformer-based Multimodal Fusion Network），通过非对称跨模态特征交互机制融合可见光（RGB）与热红外（T）互补信息，在低照度与复杂环境下实现稳健感知。
-            </p>
-            <div class="project-footer">
-              <ul class="tag-list">
-                <li>Python</li>
-                <li>PyTorch</li>
-                <li>YOLOv11</li>
-                <li>RGB-T Fusion</li>
-                <li>Transformer</li>
-              </ul>
-              <div class="project-links">
-                <a class="repo-link" href="https://github.com/Chansir00/ATMFNet" target="_blank" rel="noopener noreferrer">
-                  <span>Code</span>
-                  <span class="star-count" data-stars="1">★ 1</span>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge" data-i18n="p2.badge">多模态融合 · RGB-T 目标检测</span>
+                <span class="project-date">2025 – 2026</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://github.com/Chansir00/ATMFNet" target="_blank" rel="noopener noreferrer" data-i18n="p2.title">
+                  ATMFNet：面向 RGB-T 目标检测的非对称 Transformer 多模态融合网络
                 </a>
+              </h3>
+              <p class="project-desc" data-i18n="p2.desc">
+                基于 YOLOv11 架构改进的双模态目标检测网络，通过非对称跨模态特征交互机制融合可见光（RGB）与热红外（T）互补信息，在低照度与复杂环境下保持稳健感知。
+              </p>
+              <div class="project-footer">
+                <ul class="tag-list">
+                  <li>Python</li>
+                  <li>PyTorch</li>
+                  <li>YOLOv11</li>
+                  <li>RGB-T Fusion</li>
+                  <li>Transformer</li>
+                </ul>
+                <div class="project-links">
+                  <a class="repo-link" href="https://github.com/Chansir00/ATMFNet" target="_blank" rel="noopener noreferrer">
+                    <span>Code</span>
+                    <span class="star-count" data-stars="1">★ 1</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
         </article>
 
-        <!-- Project 3: SmartCar Loongson -->
-        <article class="project-card" data-category="robotics" data-repo="smartcar">
-          <div class="project-visual" aria-hidden="true">
-            <svg viewBox="0 0 260 150" class="schematic-svg">
-              <rect x="8" y="8" width="244" height="134" rx="8" class="svg-frame"/>
-              <rect x="20" y="34" width="60" height="82" rx="5" class="svg-box"/>
-              <text x="50" y="64" class="svg-title">Camera</text>
-              <text x="50" y="79" class="svg-sub">OpenCV</text>
-              <text x="50" y="93" class="svg-sub">LoongArch</text>
-              <path d="M80 75 L100 75" class="svg-line"/>
-              <rect x="100" y="34" width="68" height="82" rx="6" class="svg-box-strong"/>
-              <text x="134" y="64" class="svg-title-inv">2K0300</text>
-              <text x="134" y="79" class="svg-sub-inv">Custom Linux</text>
-              <text x="134" y="93" class="svg-sub-inv">Kernel + C++</text>
-              <path d="M168 75 L188 75" class="svg-line"/>
-              <rect x="188" y="42" width="52" height="66" rx="5" class="svg-box-accent"/>
-              <text x="214" y="72" class="svg-title">PWM</text>
-              <text x="214" y="86" class="svg-sub">Control</text>
-            </svg>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <span class="project-badge" data-i18n="p3.badge">嵌入式 Linux · 智能车竞赛</span>
-              <span class="project-date">2025</span>
+        <!-- Project 3: MAD (Undergraduate Thesis) -->
+        <article class="project-card magical-card" data-category="signal">
+          <div class="card-inner project-inner">
+            <div class="project-visual card-gridline" aria-hidden="true">
+              <svg viewBox="0 0 260 156" class="schematic-svg">
+                <rect x="14" y="34" width="58" height="88" rx="6" class="svg-box"/>
+                <path d="M21 72 L31 64 L41 79 L51 60 L61 74 L67 68" class="svg-line"/>
+                <text x="43" y="96" class="svg-title">Mag. Raw</text>
+                <text x="43" y="109" class="svg-sub">Low SNR</text>
+                <path d="M72 78 L94 78" class="svg-line"/>
+                <rect x="94" y="32" width="76" height="92" rx="8" class="svg-box-violet"/>
+                <text x="132" y="64" class="svg-title">SLR-SVD</text>
+                <text x="132" y="80" class="svg-sub">FL-BSVD</text>
+                <text x="132" y="95" class="svg-sub">T-F-S Const.</text>
+                <path d="M170 78 L190 78" class="svg-line"/>
+                <rect x="190" y="34" width="56" height="88" rx="6" class="svg-box-emerald"/>
+                <path d="M197 92 L207 92 L216 54 L225 92 L239 92" class="svg-signal"/>
+                <text x="218" y="110" class="svg-sub">Recovered</text>
+              </svg>
             </div>
-            <h3 class="project-title">
-              <a href="https://github.com/Chansir00/smartcar" target="_blank" rel="noopener noreferrer" data-i18n="p3.title">
-                2025 全国大学生智能汽车竞赛 · 极速光电龙芯组视觉控制系统
-              </a>
-            </h3>
-            <p class="project-desc" data-i18n="p3.desc">
-              基于龙芯 2K0300 国产嵌入式开发板，从底层完成 Linux 内核裁剪编译、Wi-Fi/SSH 网络环境配置与龙芯架构（LoongArch）OpenCV 交叉编译，基于 CMake 与 C/C++ 实现高速赛道图像采集、特征提取与闭环运动控制。
-            </p>
-            <div class="project-footer">
-              <ul class="tag-list">
-                <li>C / C++</li>
-                <li>Loongson 2K0300</li>
-                <li>Linux Kernel</li>
-                <li>OpenCV</li>
-                <li>CMake</li>
-              </ul>
-              <div class="project-links">
-                <a class="repo-link" href="https://github.com/Chansir00/smartcar" target="_blank" rel="noopener noreferrer">
-                  <span>Code</span>
-                  <span class="star-count" data-stars="2">★ 2</span>
-                </a>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge" data-i18n="p4.badge">本科毕业设计 · 磁异常信号处理</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title" data-i18n="p4.title">
+                MAD：基于时频空间约束的微弱磁异常信号低秩恢复方法
+              </h3>
+              <p class="project-desc" data-i18n="p4.desc">
+                围绕复杂背景噪声下的微弱磁异常检测（MAD）问题，在 MATLAB 中实现并对比 SVD、SLR-SVD 与 FL-BSVD 等低秩矩阵恢复方法，结合时频域与空间域联合约束完成仿真对照与实测磁场矩阵恢复验证。
+              </p>
+              <div class="project-footer">
+                <ul class="tag-list">
+                  <li>MATLAB</li>
+                  <li>SVD / SLR-SVD</li>
+                  <li>FL-BSVD</li>
+                  <li>Low-Rank Recovery</li>
+                  <li>Signal Processing</li>
+                </ul>
+                <div class="project-links">
+                  <span class="repo-link is-static" data-i18n="p4.status">本科毕业设计 · 私有仓库</span>
+                </div>
               </div>
             </div>
           </div>
         </article>
 
-        <!-- Project 4: MAD (Undergraduate Thesis) -->
-        <article class="project-card" data-category="signal">
-          <div class="project-visual" aria-hidden="true">
-            <svg viewBox="0 0 260 150" class="schematic-svg">
-              <rect x="8" y="8" width="244" height="134" rx="8" class="svg-frame"/>
-              <!-- Noisy Magnetic Matrix -->
-              <rect x="18" y="34" width="58" height="76" rx="5" class="svg-box"/>
-              <path d="M24 68 L34 62 L44 74 L54 58 L64 70 L70 64" class="svg-line"/>
-              <text x="47" y="90" class="svg-title">Mag. Raw</text>
-              <text x="47" y="102" class="svg-sub">Weak SNR</text>
-              <path d="M76 72 L96 72" class="svg-line"/>
-              <!-- Low-Rank Recovery -->
-              <rect x="96" y="32" width="74" height="80" rx="6" class="svg-box-strong"/>
-              <text x="133" y="60" class="svg-title-inv">SLR-SVD</text>
-              <text x="133" y="75" class="svg-sub-inv">FL-BSVD</text>
-              <text x="133" y="90" class="svg-sub-inv">T-F-S Const.</text>
-              <path d="M170 72 L190 72" class="svg-line"/>
-              <!-- Recovered Anomaly -->
-              <rect x="190" y="34" width="52" height="76" rx="5" class="svg-box-accent"/>
-              <path d="M196 86 L206 86 L214 52 L222 86 L236 86" class="svg-det" style="stroke-dasharray:none"/>
-              <text x="216" y="102" class="svg-sub">Recovered</text>
-            </svg>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <span class="project-badge" data-i18n="p4.badge">本科毕业设计 · 磁异常信号处理</span>
-              <span class="project-date">2026</span>
+        <!-- Project 4: SmartCar Loongson -->
+        <article class="project-card magical-card" data-category="robotics" data-repo="smartcar">
+          <div class="card-inner project-inner">
+            <div class="project-visual card-gridline" aria-hidden="true">
+              <svg viewBox="0 0 260 156" class="schematic-svg">
+                <rect x="14" y="34" width="60" height="88" rx="6" class="svg-box"/>
+                <text x="44" y="68" class="svg-title">Camera</text>
+                <text x="44" y="83" class="svg-sub">OpenCV</text>
+                <text x="44" y="97" class="svg-sub">LoongArch</text>
+                <path d="M74 78 L94 78" class="svg-line"/>
+                <rect x="94" y="34" width="74" height="88" rx="8" class="svg-box-violet"/>
+                <text x="131" y="68" class="svg-title">2K0300</text>
+                <text x="131" y="83" class="svg-sub">Linux Kernel</text>
+                <text x="131" y="97" class="svg-sub">C++ / CMake</text>
+                <path d="M168 78 L188 78" class="svg-line"/>
+                <rect x="188" y="42" width="58" height="72" rx="6" class="svg-box-cyan"/>
+                <text x="217" y="75" class="svg-title">Fuzzy-PID</text>
+                <text x="217" y="90" class="svg-sub">Control</text>
+              </svg>
             </div>
-            <h3 class="project-title" data-i18n="p4.title">
-              MAD：基于时频空间约束的微弱磁异常信号低秩恢复方法
-            </h3>
-            <p class="project-desc" data-i18n="p4.desc">
-              围绕复杂背景噪声下的微弱磁异常检测（MAD）问题，在 MATLAB 中实现并对比了 SVD、SLR-SVD 与 FL-BSVD 等低秩矩阵恢复方法，结合时频域与空间域联合约束完成仿真对照与实测磁场矩阵恢复验证。
-            </p>
-            <div class="project-footer">
-              <ul class="tag-list">
-                <li>MATLAB</li>
-                <li>SVD / SLR-SVD</li>
-                <li>FL-BSVD</li>
-                <li>Low-Rank Recovery</li>
-                <li>Signal Processing</li>
-              </ul>
-              <div class="project-links">
-                <span class="repo-link is-static" data-i18n="p4.status">B.Eng. Thesis · Private</span>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge" data-i18n="p3.badge">嵌入式 Linux · 智能车竞赛</span>
+                <span class="project-date">2025</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://github.com/Chansir00/smartcar" target="_blank" rel="noopener noreferrer" data-i18n="p3.title">
+                  2025 全国大学生智能汽车竞赛 · 极速光电龙芯组视觉控制系统
+                </a>
+              </h3>
+              <p class="project-desc" data-i18n="p3.desc">
+                基于龙芯 2K0300 国产嵌入式开发板，完成 Linux 内核编译、Wi-Fi/SSH 配置与龙芯架构 OpenCV 交叉编译，基于 C/C++ 与 CMake 实现高速赛道视觉处理与模糊 PID 闭环控制。
+              </p>
+              <div class="project-footer">
+                <ul class="tag-list">
+                  <li>C / C++</li>
+                  <li>Loongson 2K0300</li>
+                  <li>Linux Kernel</li>
+                  <li>OpenCV</li>
+                  <li>CMake</li>
+                </ul>
+                <div class="project-links">
+                  <a class="repo-link" href="https://github.com/Chansir00/smartcar" target="_blank" rel="noopener noreferrer">
+                    <span>Code</span>
+                    <span class="star-count" data-stars="2">★ 2</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
         </article>
 
         <!-- Project 5: Robotics & Flight Competitions -->
-        <article class="project-card" data-category="robotics" data-repo="2024robotcup">
-          <div class="project-visual" aria-hidden="true">
-            <svg viewBox="0 0 260 150" class="schematic-svg">
-              <rect x="8" y="8" width="244" height="134" rx="8" class="svg-frame"/>
-              <rect x="22" y="30" width="96" height="38" rx="5" class="svg-box"/>
-              <text x="70" y="47" class="svg-title">RoboCup 2024</text>
-              <text x="70" y="60" class="svg-sub">Python / C++</text>
-              <rect x="22" y="82" width="96" height="38" rx="5" class="svg-box"/>
-              <text x="70" y="99" class="svg-title">CRAIC 2025</text>
-              <text x="70" y="112" class="svg-sub">Robotics &amp; AI</text>
-              <path d="M118 49 L146 75 M118 101 L146 75" class="svg-line"/>
-              <rect x="146" y="42" width="92" height="66" rx="6" class="svg-box-strong"/>
-              <text x="192" y="68" class="svg-title-inv">Autonomy</text>
-              <text x="192" y="83" class="svg-sub-inv">Perception +</text>
-              <text x="192" y="96" class="svg-sub-inv">Flight / Control</text>
-            </svg>
-          </div>
-          <div class="project-body">
-            <div class="project-top">
-              <span class="project-badge" data-i18n="p5.badge">机器人与无人机 · 竞赛工程合集</span>
-              <span class="project-date">2024 – 2025</span>
+        <article class="project-card magical-card" data-category="robotics" data-repo="2024robotcup">
+          <div class="card-inner project-inner">
+            <div class="project-visual card-gridline" aria-hidden="true">
+              <svg viewBox="0 0 260 156" class="schematic-svg">
+                <rect x="16" y="30" width="96" height="40" rx="6" class="svg-box"/>
+                <text x="64" y="48" class="svg-title">RoboCup 2024</text>
+                <text x="64" y="61" class="svg-sub">Python / C++</text>
+                <rect x="16" y="86" width="96" height="40" rx="6" class="svg-box"/>
+                <text x="64" y="104" class="svg-title">CRAIC 2025</text>
+                <text x="64" y="117" class="svg-sub">Robotics &amp; AI</text>
+                <path d="M112 50 L142 78 M112 106 L142 78" class="svg-line"/>
+                <rect x="142" y="42" width="102" height="72" rx="8" class="svg-box-violet"/>
+                <text x="193" y="72" class="svg-title">Autonomy</text>
+                <text x="193" y="87" class="svg-sub">Perception +</text>
+                <text x="193" y="100" class="svg-sub">Flight Control</text>
+              </svg>
             </div>
-            <h3 class="project-title">
-              <a href="https://github.com/Chansir00/2024robotcup" target="_blank" rel="noopener noreferrer" data-i18n="p5.title">
-                机器人感知决策与无人机嵌入式控制竞赛项目（RoboCup / CRAIC / Flight）
-              </a>
-            </h3>
-            <p class="project-desc" data-i18n="p5.desc">
-              整合多项国家级机器人与无人机赛事开发经验：涵盖 2024 RoboCup 机器人任务规划（Python/C++）、2025 中国机器人及人工智能大赛（CRAIC）团队系统，以及 2024 无人机嵌入式飞行控制底层固件开发（C / Makefile）。
-            </p>
-            <div class="project-footer">
-              <ul class="tag-list">
-                <li>Python</li>
-                <li>C / C++</li>
-                <li>ROS2</li>
-                <li>Embedded C</li>
-                <li>CMake</li>
-              </ul>
-              <div class="project-links">
-                <a class="repo-link" href="https://github.com/Chansir00/2024robotcup" target="_blank" rel="noopener noreferrer">RoboCup</a>
-                <a class="repo-link" href="https://github.com/Chansir00/CRAIC2025-TEAM-SLF0D53N" target="_blank" rel="noopener noreferrer">CRAIC '25</a>
-                <a class="repo-link" href="https://github.com/Chansir00/flight_2024" target="_blank" rel="noopener noreferrer">Flight '24</a>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge" data-i18n="p5.badge">机器人与无人机 · 竞赛工程合集</span>
+                <span class="project-date">2024 – 2025</span>
+              </div>
+              <h3 class="project-title">
+                <a href="https://github.com/Chansir00/2024robotcup" target="_blank" rel="noopener noreferrer" data-i18n="p5.title">
+                  机器人感知决策与无人机嵌入式控制竞赛项目（RoboCup / CRAIC / Flight）
+                </a>
+              </h3>
+              <p class="project-desc" data-i18n="p5.desc">
+                涵盖 2024 RoboCup 机器人任务规划（Python/C++）、2025 中国机器人及人工智能大赛（CRAIC Team SLF0D53N）系统联调，以及 2024 无人机嵌入式飞行控制底层固件开发（C / Makefile）。
+              </p>
+              <div class="project-footer">
+                <ul class="tag-list">
+                  <li>Python</li>
+                  <li>C / C++</li>
+                  <li>ROS2</li>
+                  <li>Embedded C</li>
+                  <li>CMake</li>
+                </ul>
+                <div class="project-links">
+                  <a class="repo-link" href="https://github.com/Chansir00/2024robotcup" target="_blank" rel="noopener noreferrer">RoboCup</a>
+                  <a class="repo-link" href="https://github.com/Chansir00/CRAIC2025-TEAM-SLF0D53N" target="_blank" rel="noopener noreferrer">CRAIC '25</a>
+                  <a class="repo-link" href="https://github.com/Chansir00/flight_2024" target="_blank" rel="noopener noreferrer">Flight '24</a>
+                </div>
               </div>
             </div>
           </div>
@@ -451,13 +419,12 @@
       </div>
     </section>
 
-    <!-- Competitions & Engineering Experience -->
+    <!-- Competitions -->
     <section class="section" id="competitions" aria-labelledby="comp-heading">
       <div class="section-header">
         <h2 id="comp-heading" data-i18n="comp.title">学科竞赛与工程实践</h2>
       </div>
       <div class="timeline-table">
-        <!-- 提示：你可以在此处补充具体获奖等级（如国家级/省级一等奖） -->
         <div class="timeline-row">
           <div class="timeline-year">2025</div>
           <div class="timeline-detail">
@@ -511,15 +478,17 @@
           <div class="section-header">
             <h2 id="edu-heading" data-i18n="edu.title">教育背景</h2>
           </div>
-          <div class="edu-card">
-            <div class="edu-top">
-              <h3 data-i18n="edu.school">中国地质大学（武汉）</h3>
-              <span class="edu-period" data-i18n="edu.period">本科在读</span>
+          <div class="magical-card">
+            <div class="card-inner edu-card">
+              <div class="edu-top">
+                <h3 data-i18n="edu.school">中国地质大学（武汉）</h3>
+                <span class="edu-period" data-i18n="edu.period">本科在读</span>
+              </div>
+              <p class="edu-degree" data-i18n="edu.degree">工学学士 · 自动化专业（自动化学院）</p>
+              <p class="edu-courses" data-i18n="edu.courses">
+                主修自动控制原理、嵌入式系统开发、数字图像处理、计算机视觉与机器人操作系统（ROS2）。
+              </p>
             </div>
-            <p class="edu-degree" data-i18n="edu.degree">工学学士 · 自动化专业（自动化学院）</p>
-            <p class="edu-courses" data-i18n="edu.courses">
-              核心方向涵盖自动控制原理、嵌入式系统开发、数字图像处理、计算机视觉与机器人操作系统（ROS2）。
-            </p>
           </div>
         </div>
 
@@ -528,54 +497,62 @@
             <h2 data-i18n="skills.title">技术栈</h2>
           </div>
           <dl class="skills-list">
-            <div>
-              <dt data-i18n="skills.s1Label">视觉与深度学习</dt>
-              <dd data-i18n="skills.s1Val">PyTorch · OpenCV · Grounding-DINO · YOLOv11 · RGB-T / 红外目标检测 · 多模态融合</dd>
+            <div class="magical-card">
+              <div class="card-inner skill-inner">
+                <dt data-i18n="skills.s1Label">视觉与深度学习</dt>
+                <dd data-i18n="skills.s1Val">PyTorch · OpenCV · Grounding-DINO · YOLOv11 · RGB-T / 红外目标检测 · 多模态融合</dd>
+              </div>
             </div>
-            <div>
-              <dt data-i18n="skills.s2Label">机器人与嵌入式</dt>
-              <dd data-i18n="skills.s2Val">C / C++ · ROS2 · Embedded Linux · LoongArch (2K0300) · 内核与交叉编译 · Makefile / CMake</dd>
+            <div class="magical-card">
+              <div class="card-inner skill-inner">
+                <dt data-i18n="skills.s2Label">机器人与嵌入式</dt>
+                <dd data-i18n="skills.s2Val">C / C++ · ROS2 · Embedded Linux · LoongArch (2K0300) · 内核与交叉编译 · Makefile / CMake</dd>
+              </div>
             </div>
-            <div>
-              <dt data-i18n="skills.s3Label">信号处理与工具</dt>
-              <dd data-i18n="skills.s3Val">MATLAB · Python · SVD / 低秩矩阵恢复 · Git · Docker · Linux Shell</dd>
+            <div class="magical-card">
+              <div class="card-inner skill-inner">
+                <dt data-i18n="skills.s3Label">信号处理与工具</dt>
+                <dd data-i18n="skills.s3Val">MATLAB · Python · SVD / 低秩矩阵恢复 · Git · Docker · Linux Shell</dd>
+              </div>
             </div>
           </dl>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact -->
     <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
-      <div class="contact-box">
-        <div>
-          <h2 id="contact-heading" data-i18n="contact.title">交流与联系</h2>
-          <p class="contact-desc" data-i18n="contact.desc">
-            欢迎就红外/多模态目标检测研究、机器人与嵌入式开发、学术合作或推免/求职机会与我联系。
-          </p>
-        </div>
-        <div class="contact-actions">
-          <a class="contact-item" href="mailto:a642717304@gmail.com">
-            <span class="contact-label">Email</span>
-            <span class="contact-value">a642717304@gmail.com</span>
-          </a>
-          <a class="contact-item" href="https://github.com/Chansir00" target="_blank" rel="noopener noreferrer">
-            <span class="contact-label">GitHub</span>
-            <span class="contact-value">github.com/Chansir00</span>
-          </a>
+      <div class="magical-card">
+        <div class="card-inner contact-box">
+          <div>
+            <h2 id="contact-heading" data-i18n="contact.title">交流与联系</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              欢迎就红外/多模态目标检测、磁异常信号处理、机器人与嵌入式开发或科研合作与我联系。
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="contact-item" href="mailto:a642717304@gmail.com">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">a642717304@gmail.com</span>
+            </a>
+            <a class="contact-item" href="https://github.com/Chansir00" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/Chansir00</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
+    <div class="footer-divider" aria-hidden="true"></div>
     <div class="container footer-inner">
-      <p>© <span id="yearNow">2026</span> Junxin Chen · <span data-i18n="footer.city">Wuhan, China</span></p>
-      <p class="footer-note" data-i18n="footer.note">Built for clarity and academic readability · Hosted on GitHub Pages</p>
+      <p>© <span id="yearNow">2026</span> Junxin Chen · <span data-i18n="footer.city">中国 · 武汉</span></p>
+      <p class="footer-note" data-i18n="footer.note">Academic Homepage · Hosted on GitHub Pages</p>
     </div>
   </footer>
 
-  <!-- Subtle Copy Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="assets/main.js"></script>
