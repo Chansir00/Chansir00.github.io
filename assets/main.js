@@ -1,10 +1,5 @@
 /* ==========================================================================
-   Junxin Chen — Restrained Obsidian-Violet Academic Homepage Scripts
-   - Bilingual ZH / EN switching
-   - Subtle pointer spotlight on .magical-card borders
-   - Project category filtering
-   - Copy-email toast + Print CV
-   - Live GitHub star count refresh
+   Junxin Chen — Obsidian-Violet Academic Homepage Scripts
    ========================================================================== */
 
 (function () {
@@ -13,191 +8,208 @@
   const I18N = {
     zh: {
       "nav.about": "简介",
-      "nav.research": "科研与项目",
-      "nav.competitions": "竞赛经历",
-      "nav.education": "教育与技术栈",
-      "nav.contact": "联系",
-      "hero.affiliation": "中国地质大学（武汉） · 自动化专业本科生",
+      "nav.news": "动态",
+      "nav.education": "教育",
+      "nav.publications": "论文",
+      "nav.research": "科研项目",
+      "nav.awards": "奖项与荣誉",
+      "hero.cnName": "陈骏鑫",
+      "hero.affiliation": "中国地质大学（武汉）测控技术与仪器本科 · 已保研至上海交通大学自动化与感知学院",
       "hero.p1":
-        "我就读于<strong>中国地质大学（武汉）自动化专业</strong>，研究兴趣集中在<strong>红外与多模态（RGB-T）目标检测</strong>、<strong>微弱磁异常信号低秩恢复</strong>，以及<strong>嵌入式视觉与机器人系统</strong>。",
+        "我目前就读于<strong>中国地质大学（武汉）人工智能与自动化学院</strong>测控技术与仪器专业（GPA 4.0/5.0，专业排名 2/56，前 3%），已推免至<strong>上海交通大学自动化与感知学院</strong>攻读研究生。",
       "hero.p2":
-        "工作围绕算法研究与系统落地展开：在 PyTorch 上开展文本描述增强的 Grounding-DINO 红外少样本检测与非对称 Transformer RGB-T 融合网络（ATMFNet）研究，在 MATLAB 中推进基于时频空间约束的磁异常低秩恢复毕业设计（MAD），并在龙芯 2K0300 Linux 与 ROS2 平台完成嵌入式工程实现。",
+        "我的研究兴趣聚焦于<strong>RGB-T 多模态目标检测</strong>、<strong>视觉-语言少样本微调</strong>、<strong>微弱磁异常信号低秩恢复</strong>以及<strong>四足/嵌入式机器人感知与控制</strong>。以第一作者在 <strong>AAICV 2026</strong> 发表多模态检测论文，并主持或参与多项国家级机器人赛事及大创项目。",
       "hero.interestsLabel": "研究方向",
-      "hero.int1": "红外 / RGB-T 目标检测",
+      "hero.int1": "RGB-T 多模态目标检测",
       "hero.int2": "微弱磁异常信号低秩恢复",
       "hero.int3": "视觉-语言少样本微调",
-      "hero.int4": "嵌入式视觉与机器人系统",
+      "hero.int4": "机器人感知与嵌入式控制",
       "hero.copyEmail": "复制邮箱",
       "hero.printCv": "导出简历 PDF",
-      "meta.locationLabel": "地点",
-      "meta.locationVal": "中国 · 武汉",
-      "meta.schoolLabel": "院校",
+      "meta.nextLabel": "去向",
+      "meta.nextVal": "上海交通大学（保研）",
+      "meta.schoolLabel": "本科",
       "meta.schoolVal": "中国地质大学（武汉）",
-      "meta.majorLabel": "专业",
-      "meta.majorVal": "自动化 (B.Eng.)",
+      "meta.gpaLabel": "成绩",
+      "meta.gpaVal": "GPA 4.0/5.0 · 2/56 (前 3%)",
       "meta.emailLabel": "邮箱",
       "news.title": "近期动态",
-      "news.n4":
-        "开展本科毕业设计 <strong>MAD</strong>：基于时频空间约束的微弱磁异常信号低秩恢复方法研究与验证（SVD / SLR-SVD / FL-BSVD）。",
-      "news.n1":
-        "开源基于文本描述增强的 <strong>Grounding-DINO</strong> 红外 FLIR 少样本（10-shot）目标检测微调工程。",
-      "news.n2":
-        "更新 <strong>ATMFNet</strong>：面向 RGB-T 多模态目标检测的非对称 Transformer 融合网络（YOLOv11 增强架构）。",
-      "news.n3":
-        "完成 2025 全国大学生智能汽车竞赛（极速光电龙芯组）与 CRAIC 2025 机器人系统开发。",
-      "projects.title": "科研与精选项目",
-      "projects.subtitle": "红外多模态目标检测、微弱磁异常信号恢复与嵌入式机器人系统",
+      "news.n1": "论文 <strong>ATMFNet</strong>（RGB-T 非对称 Transformer 多模态目标检测网络）被 <strong>AAICV 2026</strong> 国际会议录用（第一作者）。",
+      "news.n2": "获推免资格，保研至<strong>上海交通大学自动化与感知学院</strong>。",
+      "news.n3": "开展本科毕业设计 <strong>MAD</strong>：基于时频空间约束的微弱磁异常信号低秩恢复方法研究（SVD / SLR-SVD / FL-BSVD）。",
+      "news.n4": "获<strong>第二十七届中国机器人及人工智能大赛 国家一等奖</strong>（龙芯 2K0300 视觉导航智能车）。",
+      "news.n5": "连续两年获评<strong>国家奖学金</strong>与<strong>校级优秀学生标兵</strong>。",
+      "edu.title": "教育背景",
+      "edu.sjtu": "上海交通大学 · 自动化与感知学院",
+      "edu.sjtuPeriod": "已保研 · 即将入学",
+      "edu.sjtuDeg": "推免研究生（控制与智能感知方向）",
+      "edu.cug": "中国地质大学（武汉） · 人工智能与自动化学院",
+      "edu.cugPeriod": "2023.09 – 至今",
+      "edu.cugDeg": "工学学士 · 测控技术与仪器 · GPA: 4.0/5.0 · 排名: 2/56（前 3%）",
+      "edu.cugCourses":
+        "主修课程：电子测量原理(96)、微弱信号检测技术(96)、线性代数(95)、复变函数与积分变换(95)、计算机程序设计(95)、精密机械(95)、自动控制原理(92)、模拟/数字电子技术(90)；英语：CET-6 470 / CET-4 541。",
+      "pub.title": "论文发表",
+      "pub.authors": "<strong>Junxin Chen</strong>（第一作者） · <em>AAICV 2026 国际会议录用</em>",
+      "pub.desc":
+        "设计 CNN-Transformer 非对称双分支骨干网络，提出 CMFA 跨模态特征适配模块与 DAF 双注意力融合模块，并结合知识蒸馏策略在保证检测精度的同时降低计算开销，实现复杂环境下的实时 RGB-T 目标检测。",
+      "projects.title": "科研与工程项目",
+      "projects.subtitle": "多模态视觉检测、微弱磁异常信号恢复、四足救援机器人与国产芯片智能车",
       "filter.all": "全部",
-      "filter.cv": "视觉与 AI",
+      "filter.cv": "视觉与多模态",
       "filter.signal": "信号处理",
       "filter.robotics": "机器人与嵌入式",
-      "p1.badge": "计算机视觉 · 视觉-语言模型",
-      "p1.title": "基于文本描述增强的 Grounding-DINO 红外 FLIR 少样本目标检测微调研究",
+      "p1.badge": "多模态目标检测 · AAICV 2026 第一作者",
+      "p1.title": "ATMFNet：非对称 Transformer 多模态 RGB-T 目标检测网络",
       "p1.desc":
-        "针对热红外图像纹理缺失与标注稀缺问题，基于 Grounding-DINO 构建面向 FLIR 数据集的少样本（10-shot）微调流水线，引入多提示词文本描述增强以提升跨模态语义对齐与检测泛化能力。",
-      "p2.badge": "多模态融合 · RGB-T 目标检测",
-      "p2.title": "ATMFNet：面向 RGB-T 目标检测的非对称 Transformer 多模态融合网络",
+        "设计 CNN-Transformer 非对称双分支骨干网络，提出 CMFA 跨模态特征适配模块与 DAF 双注意力融合模块，引入知识蒸馏训练策略，在保证精度的同时降低计算开销，实现复杂环境下的实时多模态检测。",
+      "p2.badge": "视觉-语言模型 · 红外少样本微调",
+      "p2.title": "基于文本描述增强的 Grounding-DINO 红外 FLIR 少样本目标检测研究",
       "p2.desc":
-        "基于 YOLOv11 架构改进的双模态目标检测网络，通过非对称跨模态特征交互机制融合可见光（RGB）与热红外（T）互补信息，在低照度与复杂环境下保持稳健感知。",
-      "p4.badge": "本科毕业设计 · 磁异常信号处理",
-      "p4.title": "MAD：基于时频空间约束的微弱磁异常信号低秩恢复方法",
-      "p4.desc":
-        "围绕复杂背景噪声下的微弱磁异常检测（MAD）问题，在 MATLAB 中实现并对比 SVD、SLR-SVD 与 FL-BSVD 等低秩矩阵恢复方法，结合时频域与空间域联合约束完成仿真对照与实测磁场矩阵恢复验证。",
-      "p4.status": "本科毕业设计 · 私有仓库",
-      "p3.badge": "嵌入式 Linux · 智能车竞赛",
-      "p3.title": "2025 全国大学生智能汽车竞赛 · 极速光电龙芯组视觉控制系统",
+        "针对热红外图像纹理缺失与标注稀缺问题，基于 Grounding-DINO 构建面向 FLIR 数据集的 10-shot 微调流水线，通过多提示词文本描述增强提升跨模态语义对齐与检测泛化性能。",
+      "p3.badge": "本科毕业设计 · 微弱磁异常信号处理",
+      "p3.title": "MAD：基于时频空间约束的微弱磁异常信号低秩恢复方法",
       "p3.desc":
-        "基于龙芯 2K0300 国产嵌入式开发板，完成 Linux 内核编译、Wi-Fi/SSH 配置与龙芯架构 OpenCV 交叉编译，基于 C/C++ 与 CMake 实现高速赛道视觉处理与模糊 PID 闭环控制。",
-      "p5.badge": "机器人与无人机 · 竞赛工程合集",
-      "p5.title": "机器人感知决策与无人机嵌入式控制竞赛项目（RoboCup / CRAIC / Flight）",
+        "围绕复杂背景噪声下的微弱磁异常检测问题，在 MATLAB 中实现并对比 SVD、SLR-SVD 与 FL-BSVD 等低秩矩阵恢复算法，结合时频域与空间域联合约束完成仿真对照与实测磁场矩阵恢复验证。",
+      "p3.status": "本科毕业设计 · 私有仓库",
+      "p4.badge": "ROS 四足机器人 · 国家级大创项目",
+      "p4.title": "基于 ROS 的智能四足救援机器人系统研究",
+      "p4.desc":
+        "面向灾后搜救场景，基于绝影 Lite3 四足机器人平台研究 Mediapipe + YOLOv5 目标检测与推理部署；设计基于 OpenCV 的路径检测与偏差计算方法，结合 PID 控制实现自主巡线、目标跟踪与搜救任务。获 RoboCup 国家二等奖、中国高校智能机器人创意大赛国家二等奖。",
+      "p5.badge": "国产嵌入式 · CRAIC 国家一等奖",
+      "p5.title": "基于龙芯 2K0300 的视觉导航智能车系统研究",
       "p5.desc":
-        "涵盖 2024 RoboCup 机器人任务规划（Python/C++）、2025 中国机器人及人工智能大赛（CRAIC Team SLF0D53N）系统联调，以及 2024 无人机嵌入式飞行控制底层固件开发（C / Makefile）。",
-      "comp.title": "学科竞赛与工程实践",
-      "comp.c1Title": "全国大学生智能汽车竞赛 · 极速光电龙芯组",
-      "comp.c1Desc":
-        "负责龙芯 2K0300 嵌入式 Linux 系统构建、内核编译、OpenCV 交叉编译及视觉巡线控制软件开发。",
-      "comp.c2Title": "中国机器人及人工智能大赛（CRAIC 2025）",
-      "comp.c2Desc": "作为核心队员（Team SLF0D53N）参与机器人智能感知与任务系统联调与参赛部署。",
-      "comp.c3Title": "RoboCup 机器人世界杯中国赛",
-      "comp.c3Desc": "使用 Python / C++ 与 CMake 参与机器人视觉感知与任务逻辑模块开发。",
-      "comp.c4Title": "无人机嵌入式飞行控制与智能车工程",
-      "comp.c4Desc": "基于 C 语言与底层外设驱动完成飞行控制固件（flight_2024）及智能车嵌入式算法模块开发。",
-      "edu.title": "教育背景",
-      "edu.school": "中国地质大学（武汉）",
-      "edu.period": "本科在读",
-      "edu.degree": "工学学士 · 自动化专业（自动化学院）",
-      "edu.courses":
-        "主修自动控制原理、嵌入式系统开发、数字图像处理、计算机视觉与机器人操作系统（ROS2）。",
-      "skills.title": "技术栈",
-      "skills.s1Label": "视觉与深度学习",
-      "skills.s1Val": "PyTorch · OpenCV · Grounding-DINO · YOLOv11 · RGB-T / 红外目标检测 · 多模态融合",
-      "skills.s2Label": "机器人与嵌入式",
-      "skills.s2Val": "C / C++ · ROS2 · Embedded Linux · LoongArch (2K0300) · 内核与交叉编译 · Makefile / CMake",
-      "skills.s3Label": "信号处理与工具",
-      "skills.s3Val": "MATLAB · Python · SVD / 低秩矩阵恢复 · Git · Docker · Linux Shell",
+        "基于国产处理器龙芯 2K0300 构建嵌入式视觉导航系统，完成 Linux 内核与 OpenCV 交叉编译；基于灰度摄像头实现赛道预处理、二值化、中心线提取与稳定视觉循迹，输出路径偏差至 PID 模块控制转向与速度。获 CRAIC 国家一等奖、智能车竞赛华南赛区三等奖。",
+      "awards.title": "竞赛奖项",
+      "aw.a1": "第二十七届中国机器人及人工智能大赛",
+      "aw.r1": "国家一等奖",
+      "aw.a2": "全国三维数字化创新设计大赛",
+      "aw.r2": "湖北省特等奖",
+      "aw.a3": "第八届中国高校智能机器人创意大赛",
+      "aw.r3": "国家二等奖",
+      "aw.a4": "中国机器人大赛暨 RoboCup 机器人世界杯中国赛",
+      "aw.r4": "国家二等奖",
+      "aw.a5": "第二十届全国大学生智能汽车竞赛",
+      "aw.r5": "华南赛区三等奖",
+      "honors.title": "奖学金与个人技能",
+      "hon.h1": "连续两年获评国家奖学金",
+      "hon.h2": "连续两年获评校级优秀学生标兵",
+      "hon.h3": "校优秀共青团员",
+      "skills.s1Label": "语言与视觉算法",
+      "skills.s1Val": "C++ · Python · PyTorch · OpenCV · ROS / ROS2 · RGB-T 目标检测",
+      "skills.s2Label": "嵌入式硬件平台",
+      "skills.s2Val": "STM32F103 · Raspberry Pi · NVIDIA Jetson · Loongson 2K0300 · Embedded Linux",
+      "skills.s3Label": "仿真与工程工具",
+      "skills.s3Val": "MATLAB · Altium Designer · Multisim · LTspice · Git · Docker",
       "contact.title": "交流与联系",
-      "contact.desc":
-        "欢迎就红外/多模态目标检测、磁异常信号处理、机器人与嵌入式开发或科研合作与我联系。",
-      "footer.city": "中国 · 武汉",
+      "contact.desc": "欢迎就多模态目标检测、微弱磁异常信号处理、四足与嵌入式机器人系统或科研合作与我联系。",
+      "footer.city": "中国 · 武汉 / 上海",
       "footer.note": "Academic Homepage · Hosted on GitHub Pages",
-      "toast.copied": "已复制邮箱：a642717304@gmail.com",
+      "toast.copied": "已复制邮箱：chenjunxin2022@cug.edu.cn",
     },
     en: {
       "nav.about": "About",
-      "nav.research": "Research",
-      "nav.competitions": "Competitions",
-      "nav.education": "Education & Stack",
-      "nav.contact": "Contact",
-      "hero.affiliation": "B.Eng. Student in Automation · China University of Geosciences (Wuhan)",
+      "nav.news": "News",
+      "nav.education": "Education",
+      "nav.publications": "Publications",
+      "nav.research": "Projects",
+      "nav.awards": "Awards & Honors",
+      "hero.cnName": "",
+      "hero.affiliation":
+        "B.Eng. at China University of Geosciences (Wuhan) · Incoming Graduate Student at Shanghai Jiao Tong University",
       "hero.p1":
-        "I am an undergraduate student majoring in <strong>Automation</strong> at <strong>China University of Geosciences (Wuhan)</strong>. My research interests include <strong>infrared &amp; RGB-T object detection</strong>, <strong>low-rank recovery for weak magnetic anomaly signals</strong>, and <strong>embedded robotics</strong>.",
+        "I am an undergraduate majoring in <strong>Measurement &amp; Control Technology and Instrumentation</strong> at <strong>China University of Geosciences (Wuhan)</strong> (GPA: 4.0/5.0, Rank: 2/56, Top 3%), and an incoming graduate student at the <strong>School of Automation and Intelligent Sensing, Shanghai Jiao Tong University</strong>.",
       "hero.p2":
-        "My work bridges algorithmic research and hardware deployment: text-description-enhanced Grounding-DINO few-shot infrared detection and asymmetric Transformer RGB-T fusion (ATMFNet) in PyTorch, undergraduate thesis research on time-frequency-space constrained magnetic anomaly recovery (MAD) in MATLAB, and embedded Linux / ROS2 systems.",
+        "My research focuses on <strong>RGB-T multimodal object detection</strong>, <strong>few-shot vision-language adaptation</strong>, <strong>low-rank recovery for weak magnetic anomaly signals</strong>, and <strong>quadruped &amp; embedded robotic perception</strong>. I published a first-author paper at <strong>AAICV 2026</strong> and led multiple national robotics competition teams.",
       "hero.interestsLabel": "Research Interests",
-      "hero.int1": "Infrared & RGB-T Detection",
+      "hero.int1": "RGB-T Multimodal Detection",
       "hero.int2": "Magnetic Anomaly Low-Rank Recovery",
       "hero.int3": "Vision-Language Few-Shot Learning",
-      "hero.int4": "Embedded Vision & Robotics",
+      "hero.int4": "Robotic Perception & Embedded Control",
       "hero.copyEmail": "Copy Email",
       "hero.printCv": "Export CV PDF",
-      "meta.locationLabel": "Location",
-      "meta.locationVal": "Wuhan, China",
-      "meta.schoolLabel": "Institution",
-      "meta.schoolVal": "China University of Geosciences (Wuhan)",
-      "meta.majorLabel": "Program",
-      "meta.majorVal": "B.Eng. in Automation",
+      "meta.nextLabel": "Next",
+      "meta.nextVal": "Shanghai Jiao Tong University",
+      "meta.schoolLabel": "B.Eng.",
+      "meta.schoolVal": "China Univ. of Geosciences (Wuhan)",
+      "meta.gpaLabel": "GPA / Rank",
+      "meta.gpaVal": "4.0/5.0 · 2/56 (Top 3%)",
       "meta.emailLabel": "Email",
-      "news.title": "Recent Updates",
-      "news.n4":
-        "Conducting B.Eng. thesis <strong>MAD</strong>: low-rank recovery for weak magnetic anomaly signals via time-frequency-space constraints (SVD / SLR-SVD / FL-BSVD).",
+      "news.title": "News",
       "news.n1":
-        "Released <strong>Grounding-DINO (FLIR)</strong>: text-description-enhanced 10-shot fine-tuning pipeline for infrared object detection.",
-      "news.n2":
-        "Updated <strong>ATMFNet</strong>: an Asymmetric Transformer-based Multimodal Fusion Network for RGB-T detection built on YOLOv11.",
+        "Our paper <strong>ATMFNet</strong> (Asymmetric Transformer-based Multimodal Fusion for RGB-T Detection) has been accepted by <strong>AAICV 2026</strong> (First Author).",
+      "news.n2": "Admitted to the <strong>School of Automation and Intelligent Sensing, Shanghai Jiao Tong University</strong>.",
       "news.n3":
-        "Completed embedded vision &amp; robotics stacks for the 2025 National Intelligent Car Race (Loongson Track) and CRAIC 2025.",
-      "projects.title": "Research & Selected Projects",
-      "projects.subtitle":
-        "Infrared multimodal detection, weak magnetic signal recovery, and embedded robotics",
+        "Conducting B.Eng. thesis <strong>MAD</strong> on low-rank recovery for weak magnetic anomaly signals (SVD / SLR-SVD / FL-BSVD).",
+      "news.n4":
+        "Won <strong>National First Prize</strong> at the 27th China Robotics &amp; AI Competition (Loongson 2K0300 vision-guided vehicle).",
+      "news.n5": "Awarded the <strong>National Scholarship</strong> and <strong>University Outstanding Student Model</strong> for two consecutive years (2024, 2025).",
+      "edu.title": "Education",
+      "edu.sjtu": "Shanghai Jiao Tong University · School of Automation and Intelligent Sensing",
+      "edu.sjtuPeriod": "Incoming Graduate",
+      "edu.sjtuDeg": "Recommended Graduate Student (Automation & Intelligent Sensing)",
+      "edu.cug": "China University of Geosciences (Wuhan) · School of Artificial Intelligence and Automation",
+      "edu.cugPeriod": "2023.09 – Present",
+      "edu.cugDeg": "B.Eng. in Measurement & Control Technology and Instrumentation · GPA: 4.0/5.0 · Rank: 2/56 (Top 3%)",
+      "edu.cugCourses":
+        "Selected Coursework: Electronic Measurement (96), Weak Signal Detection (96), Linear Algebra (95), Complex Functions (95), C Programming (95), Precision Machinery (95), Automatic Control (92), Analog & Digital Electronics (90). English: CET-6 470.",
+      "pub.title": "Selected Publications",
+      "pub.authors": "<strong>Junxin Chen</strong> (First Author) · <em>Accepted at AAICV 2026</em>",
+      "pub.desc":
+        "Designed an asymmetric CNN-Transformer dual-branch backbone with CMFA cross-modal feature adaptation, DAF dual-attention fusion, and knowledge distillation for accurate real-time RGB-T object detection.",
+      "projects.title": "Research & Engineering Projects",
+      "projects.subtitle": "Multimodal vision detection, weak magnetic signal recovery, quadruped rescue robotics, and embedded navigation",
       "filter.all": "All",
-      "filter.cv": "CV & AI",
+      "filter.cv": "Vision & Multimodal",
       "filter.signal": "Signal Processing",
       "filter.robotics": "Robotics & Embedded",
-      "p1.badge": "Computer Vision · Vision-Language",
-      "p1.title":
-        "Text-Description-Enhanced Grounding-DINO for Few-Shot Infrared (FLIR) Object Detection",
+      "p1.badge": "Multimodal Detection · AAICV 2026 First Author",
+      "p1.title": "ATMFNet: Asymmetric Transformer-based Multimodal Fusion for RGB-T Detection",
       "p1.desc":
-        "Built a 10-shot Grounding-DINO fine-tuning pipeline on FLIR thermal imagery with multi-prompt text description enhancement to improve cross-modal alignment and generalization.",
-      "p2.badge": "Multimodal Fusion · RGB-T Detection",
-      "p2.title":
-        "ATMFNet: Asymmetric Transformer-based Multimodal Fusion Network for RGB-T Object Detection",
+        "Designed an asymmetric CNN-Transformer dual-branch detector with CMFA cross-modal adaptation, DAF dual-attention fusion, and knowledge distillation to achieve real-time RGB-T perception with low compute overhead.",
+      "p2.badge": "Vision-Language · Few-Shot Infrared",
+      "p2.title": "Text-Description-Enhanced Grounding-DINO for FLIR Few-Shot Object Detection",
       "p2.desc":
-        "Enhanced YOLOv11 dual-stream detector introducing asymmetric Transformer cross-modal feature interaction between visible RGB and thermal infrared modalities.",
-      "p4.badge": "B.Eng. Thesis · Magnetic Signal Processing",
-      "p4.title":
-        "MAD: Low-Rank Recovery for Weak Magnetic Anomaly Signals via Time-Frequency-Space Constraints",
-      "p4.desc":
-        "Investigated weak magnetic anomaly detection (MAD) under complex background noise. Implemented and benchmarked SVD, SLR-SVD, and FL-BSVD low-rank recovery methods in MATLAB across synthetic and measured magnetic matrices.",
-      "p4.status": "B.Eng. Thesis · Private Repo",
-      "p3.badge": "Embedded Linux · Intelligent Car Race",
-      "p3.title":
-        "2025 National University Students Intelligent Car Race — Loongson 2K0300 Vision & Control",
+        "Built a 10-shot Grounding-DINO fine-tuning pipeline on FLIR thermal imagery using multi-prompt text description enhancement to improve cross-modal alignment and generalization.",
+      "p3.badge": "B.Eng. Thesis · Magnetic Signal Processing",
+      "p3.title": "MAD: Low-Rank Recovery for Weak Magnetic Anomaly Signals via Time-Frequency-Space Constraints",
       "p3.desc":
-        "End-to-end deployment on Loongson 2K0300: custom Linux kernel compilation, Wi-Fi/SSH provisioning, LoongArch OpenCV cross-compilation, and C++/Fuzzy-PID lane control.",
-      "p5.badge": "Robotics & UAV · Competition Systems",
-      "p5.title":
-        "Robotic Autonomy & UAV Embedded Flight Control (RoboCup / CRAIC / Flight)",
+        "Implemented and benchmarked SVD, SLR-SVD, and FL-BSVD low-rank recovery methods in MATLAB with joint time-frequency-space constraints across synthetic and measured magnetic field matrices.",
+      "p3.status": "B.Eng. Thesis · Private Repo",
+      "p4.badge": "ROS Quadruped Robotics · National Innovation Program",
+      "p4.title": "ROS-Based Intelligent Quadruped Rescue Robot System",
+      "p4.desc":
+        "Deployed Mediapipe + YOLOv5 detection on the DeepRobotics Lite3 quadruped for post-disaster rescue; designed OpenCV lane/target tracking with PID control. Won National 2nd Prize at RoboCup China Open & China University Intelligent Robot Creative Competition.",
+      "p5.badge": "Embedded Loongson · CRAIC National 1st Prize",
+      "p5.title": "Vision-Guided Intelligent Vehicle on Loongson 2K0300",
       "p5.desc":
-        "Competition engineering stacks spanning RoboCup 2024 (Python/C++), China Robotics & AI Competition 2025 (Team SLF0D53N), and embedded C flight-control firmware (flight_2024).",
-      "comp.title": "Competitions & Engineering Experience",
-      "comp.c1Title": "National University Students Intelligent Car Race (Loongson Photoelectric Track)",
-      "comp.c1Desc":
-        "Led Loongson 2K0300 Linux kernel customization, LoongArch OpenCV cross-compilation, and real-time embedded vision control.",
-      "comp.c2Title": "China Robotics and Artificial Intelligence Competition (CRAIC 2025)",
-      "comp.c2Desc": "Core team member (Team SLF0D53N) developing robotic perception and task integration.",
-      "comp.c3Title": "RoboCup China Open 2024",
-      "comp.c3Desc": "Built robotic vision and task execution modules in Python, C++, and CMake.",
-      "comp.c4Title": "UAV Embedded Flight Control & Intelligent Vehicle Systems",
-      "comp.c4Desc": "Implemented low-level C flight control firmware (flight_2024) and embedded routines.",
-      "edu.title": "Education",
-      "edu.school": "China University of Geosciences (Wuhan)",
-      "edu.period": "Undergraduate",
-      "edu.degree": "B.Eng. in Automation · School of Automation",
-      "edu.courses":
-        "Coursework across Automatic Control Theory, Embedded Systems, Digital Image Processing, Computer Vision, and ROS2.",
-      "skills.title": "Technical Stack",
-      "skills.s1Label": "CV & Deep Learning",
-      "skills.s1Val": "PyTorch · OpenCV · Grounding-DINO · YOLOv11 · RGB-T / Infrared Detection · Multimodal Fusion",
-      "skills.s2Label": "Robotics & Embedded",
-      "skills.s2Val": "C / C++ · ROS2 · Embedded Linux · LoongArch (2K0300) · Kernel & Cross-Compilation · Makefile / CMake",
-      "skills.s3Label": "Signal Processing & Tooling",
-      "skills.s3Val": "MATLAB · Python · SVD / Low-Rank Matrix Recovery · Git · Docker · Linux Shell",
+        "Built an embedded vision navigation stack on Loongson 2K0300 with OpenCV preprocessing, binarization, centerline extraction, and PID steering/velocity control. Won CRAIC National 1st Prize and Intelligent Car Race South China 3rd Prize.",
+      "awards.title": "Competitions & Awards",
+      "aw.a1": "27th China Robotics and Artificial Intelligence Competition",
+      "aw.r1": "National 1st Prize",
+      "aw.a2": "National 3D Digital Innovation Design Competition",
+      "aw.r2": "Hubei Special Prize",
+      "aw.a3": "8th China University Intelligent Robot Creative Competition",
+      "aw.r3": "National 2nd Prize",
+      "aw.a4": "RoboCup China Open",
+      "aw.r4": "National 2nd Prize",
+      "aw.a5": "20th National University Students Intelligent Car Race",
+      "aw.r5": "South China 3rd Prize",
+      "honors.title": "Honors & Technical Skills",
+      "hon.h1": "National Scholarship (2024, 2025)",
+      "hon.h2": "University Outstanding Student Model (2024, 2025)",
+      "hon.h3": "University Outstanding Youth League Member (2025)",
+      "skills.s1Label": "Languages & Vision",
+      "skills.s1Val": "C++ · Python · PyTorch · OpenCV · ROS / ROS2 · RGB-T Detection",
+      "skills.s2Label": "Embedded Platforms",
+      "skills.s2Val": "STM32F103 · Raspberry Pi · NVIDIA Jetson · Loongson 2K0300 · Embedded Linux",
+      "skills.s3Label": "Simulation & Tooling",
+      "skills.s3Val": "MATLAB · Altium Designer · Multisim · LTspice · Git · Docker",
       "contact.title": "Contact",
       "contact.desc":
-        "Open to discussions on infrared/multimodal detection, magnetic anomaly signal processing, robotics, and research collaborations.",
-      "footer.city": "Wuhan, China",
+        "Open to research collaborations on multimodal object detection, weak signal processing, and autonomous robotics.",
+      "footer.city": "Wuhan / Shanghai, China",
       "footer.note": "Academic Homepage · Hosted on GitHub Pages",
-      "toast.copied": "Email copied: a642717304@gmail.com",
+      "toast.copied": "Email copied: chenjunxin2022@cug.edu.cn",
     },
   };
 
@@ -307,7 +319,7 @@
     const observer = new IntersectionObserver(
       (entries) => {
         if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
-          setActive("#contact");
+          setActive("#awards");
           return;
         }
         entries.forEach((entry) => {
@@ -317,16 +329,6 @@
       { rootMargin: "-25% 0px -60% 0px" }
     );
     sections.forEach((sec) => observer.observe(sec));
-
-    window.addEventListener(
-      "scroll",
-      () => {
-        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
-          setActive("#contact");
-        }
-      },
-      { passive: true }
-    );
   }
 
   // Live GitHub star count refresh
@@ -340,6 +342,12 @@
         const countEl = card.querySelector(".star-count");
         if (countEl && starMap.has(name)) {
           countEl.textContent = "★ " + starMap.get(name);
+        }
+      });
+      document.querySelectorAll("[data-repo-star]").forEach((el) => {
+        const name = el.getAttribute("data-repo-star");
+        if (starMap.has(name)) {
+          el.textContent = "★ " + starMap.get(name);
         }
       });
     })
